@@ -1,105 +1,87 @@
 # Nords
 
-> A spatial graph engine that makes structured knowledge navigable — by humans through multiple visual lenses, and by AI agents through the Model Context Protocol.
+> **Figma for knowledge graphs.** A visual workspace where teams build, manage, and navigate structured knowledge — and where AI agents become true collaborators, not just chatbots.
 
 ---
 
 ## What is Nords?
 
-Nords is a workspace where domain knowledge lives as a **typed graph**. You define the kinds of things in your domain (Nord Types — like Feature, Bug, Person, Milestone), the kinds of relationships between them (Connection Types — like Blocks, Assigned To, Status), and the properties each carries. The result is a structured, schema-aware knowledge graph that can be viewed, filtered, and navigated from multiple angles simultaneously.
+Nords is **the simplest way to build and work with a knowledge graph.** If you can use Figma, you can use Nords.
 
-Every project is its own ontology. The same underlying graph can be rendered as a freeform spatial canvas, a kanban board, a persona-weighted heatmap, or a goal dependency map — each lens answers a different question without duplicating or flattening the data.
+Drag cards onto a canvas. Draw connections between them. Define what types of things exist in your world — features, people, milestones, decisions — and what relationships matter. That's it. You've just built a knowledge graph, and you didn't write a single line of code.
+
+But here's what makes Nords different from a whiteboard: **everything you create is structured, queryable, and AI-ready.** Your visual canvas is backed by a real typed graph with schemas, relationships, and rules. Switch views and the same knowledge instantly rearranges — a kanban board, a dependency map, a heatmap filtered by role. Every view is a different lens on the same living data.
+
+**Why this matters:** The next leap in AI isn't a better model — it's giving AI better knowledge to work with. Today's AI reads flat documents and guesses at context. Nords gives AI a *structured world* it can navigate — with a sense of where it is, what's complete, what's blocked, and what to do next. The result isn't just smarter answers — it's an AI that can genuinely *collaborate* with you inside the same workspace.
+
+Nords is where **humans and AI meet on the same canvas** — seeing the same knowledge, working the same problems, building understanding together.
 
 ---
 
 ## The Problem
 
-Teams build rich, structured knowledge every day — then store it in tools that throw the structure away.
+Knowledge is the most valuable thing a team produces — and every tool they use throws the structure away.
 
-A spreadsheet captures rows but loses the relationships between them. Notion captures prose but not typed schemas. Jira captures tickets but not graph topology. None of them offer a way for an AI assistant to *navigate* the knowledge — to understand where it is in the structure, what's connected, what's complete, and where to go next.
+Spreadsheets capture rows but erase the relationships between them. Notion captures prose but not typed schemas. Jira captures tickets but not the topology that connects them. **The result: knowledge that's technically stored but practically inaccessible** — trapped in formats that neither humans nor AI can truly navigate.
 
-Today, when an AI interacts with your project data, it receives a static text dump. It has no concept of position, direction, or progress. It can't tell which nodes are incomplete, which relationships are weighted more heavily for a given role, or which goals are blocked by missing prerequisites.
+And the AI gap is even wider. When today's AI assistants interact with your project data, they receive a static text dump. No sense of position. No concept of what's complete versus incomplete, what's blocked versus ready, or what matters most to the person asking. They can summarize, but they can't *orient.* They can answer questions, but they can't *collaborate.*
 
-**Nords exists to close that gap.** It gives structured knowledge a shape that both humans and AI agents can traverse — with typed schemas that define completeness, a spectrum system that encodes progression, persona lenses that encode perspective, and a session-based protocol that gives AI a sense of place.
+Meanwhile, knowledge graphs — the data structure that *could* solve this — remain locked behind technical barriers. Building one requires a developer. Querying one requires a query language. Working with one day-to-day? Not realistic for most teams.
+
+**Nords exists to break that barrier.** It makes the power of a structured knowledge graph as simple as dragging a card across a canvas — and opens that same graph to AI agents as a navigable, session-aware world they can reason about and act within.
 
 ---
 
-## How It Solves It
+## The Solution
 
-Nords introduces four mechanisms that make a knowledge graph AI-navigable:
+Nords solves this with four core ideas — each one simple on its own, transformative together.
 
-### 1. Typed Schemas with Completeness
+### 1. Visual-First Graph Building
 
-Every Nord has a type, and every type defines a **property schema** — the fields that matter, their data types, and which are required. A nord is **complete** when all its required properties have values. This gives both humans and AI a concrete, computable definition of "done" at the node level.
+You don't learn a query language. You don't configure a database. You **drag cards onto a canvas and draw lines between them.** Define your own vocabulary — what types of things exist (Features, People, Bugs, Milestones) and what kinds of relationships connect them (Blocks, Owns, Depends On). Nords handles the schema, the structure, and the rules behind the scenes.
 
-```
-NordType "Bug" → required: [Priority, Severity, Steps to Reproduce]
-Nord "Login crash" → properties: { Priority: "High", Severity: null }
-→ Status: INCOMPLETE (Severity is missing)
-```
+**The experience feels like a design tool. The output is a production-grade knowledge graph.**
 
-### 2. The Spectrum System
+### 2. One Graph, Many Views
 
-Connections carry a `distance_x` value (0.0–1.0) that maps to **stage labels** defined on the Connection Type. A "Status" connection type might define stages like `Backlog → To Do → In Progress → Review → Done`. Setting `distance_x: 0.5` places the connected nord in "In Progress."
+Every relationship in Nords carries meaning — not just "A connects to B" but *how far along* that relationship is. A feature's status, a task's priority, a milestone's progress — all encoded as a simple value that drives every view automatically.
 
-This single value drives multiple views:
-- **Board View** renders it as a **column** (kanban)
-- **Spectrum View** renders it as a **slider position** (continuous)
-- **Graph View** ignores it (spatial layout is manual)
+- **Canvas View** — freeform spatial layout, like a whiteboard with superpowers
+- **Board View** — kanban columns, generated from any relationship type
+- **Persona Lens** — a role-filtered heatmap that shows what matters most to *you*
+- **Goal Map** — a dependency graph of objectives and the work that feeds them
 
-The result: relationships encode *progression*, not just existence.
+Switch views instantly. No data duplication. No re-entry. The same knowledge, reshaped for the question you're asking right now.
 
-### 3. Persona-Weighted Navigation
+### 3. Role-Based Perspectives
 
-A Persona is a viewpoint configuration — a role like "Engineering Lead" or "Product Owner" — with a background, motivation, voice, and per-connection-type **category weights** (−100 to +100). When a persona is active, the graph is reweighted: high-weight connection types surface their connected nords more prominently, low-weight types recede.
+Different roles care about different things. An engineering lead needs blockers and status. A product owner needs business value and dependencies. A designer needs user flows and edge cases.
 
-This means the same graph serves an engineering lead (who cares about blockers and status) and a product owner (who cares about business value and dependencies) without either needing a separate workspace.
+Nords lets you define **Personas** — named viewpoints with weighted priorities. Activate a persona and the entire graph reweights: what matters surfaces, what doesn't recedes. One workspace serves every stakeholder without anyone stepping on each other's view.
 
-### 4. The Session Horizon
+### 4. AI That Navigates, Not Just Responds
 
-When an AI agent connects via MCP, it operates in a **session** — a stateful walk through the graph. At every step, the server computes a **Horizon**: the agent's current position, the persona-weighted neighbors, which required properties are unfilled, and which goals are blocked or achievable.
+When an AI agent connects to Nords, it doesn't receive a data dump — it enters a **session.** It has a position in the graph, a role, and a real-time view of what's around it, what's complete, and what's blocked. At every step, Nords computes a **Horizon** — the answer to *"What should I do next?"*
 
-The Horizon is the answer to *"What should I do next?"* — and it updates after every traversal or property update.
+The AI moves through your knowledge the way a team member would: visiting nodes, filling in gaps, evaluating goals, switching perspectives. It's not generating text about your project — it's **working inside it.**
 
 ```mermaid
 graph TD
-    A["Agent calls nords_get_briefing"] --> B["Server returns Horizon"]
-    B --> C{"Agent acts"}
-    C -->|traverse| D["nords_traverse_connection → new position, new Horizon"]
-    C -->|collect data| E["nords_update_session_nord → goal evaluation, updated Horizon"]
-    C -->|switch role| F["nords_switch_persona → reweighted Horizon"]
-    D --> C
-    E --> C
-    F --> C
+    A["AI connects to your project"] --> B["Nords computes the Horizon"]
+    B --> C{"AI decides what to do"}
+    C -->|explore| D["Navigate to a related node"]
+    C -->|fill gaps| E["Update missing information"]
+    C -->|shift perspective| F["Switch to a different role"]
+    D --> B
+    E --> B
+    F --> B
 ```
 
 ---
 
-## What's in the Box
+## Product Features
 
-### Spatial Canvas
-Freeform graph layout built on React Flow v12. Nodes are cards with typed properties; edges are styled by connection type (solid, dashed, dotted) with directional arrows. Semantic zoom tiers (`micro` / `meso` / `macro`) show or hide detail as you zoom in and out.
-
-### Board View
-Kanban columns generated from a connection type's stage labels. Drag a card between columns to update its `distance_x`. Switch which connection type drives the board to see the same nords organized by Status, Priority, Ownership, or any other relationship.
-
-### Persona Lens
-A radial heatmap centered on the active persona's avatar. Nords orbit at distances determined by category weights — heavily weighted connection types pull their nords closer to the center. A quick way to see what matters most to a given role.
-
-### Goals
-First-class entities with their own DAG canvas (circles = goals, rectangles = nords). Goals bind to nord properties — when the bound values are filled, the goal is achieved. Goals support:
-- **Prerequisites** — directed edges forming a dependency chain
-- **Exclusion groups** — achieving one goal cancels its siblings
-- **Session termination** — a goal can end the MCP session when achieved
-
-### MCP Server
-A native Model Context Protocol server (`server/src/mcp-server.ts`) exposing 20+ tools across three tiers: read-only (graph, dictionary, goals), session (traverse, update, visit, switch persona), and mutable (create/update/delete nords and connections — gated by a project flag). See **[[MCP Integration]]** for the full tool reference.
-
-### Preview Chat
-Built-in AI chat wired to the project's MCP tools. Supports session management (save, load, reset), model switching (Gemini 2.0 Flash, 2.5 Flash, 2.5 Pro), and a **Dev Mode** inspector showing the assembled system prompt, tool call timeline, session state, and token metrics.
-
-### Access Tokens
-Per-project tokens for external MCP clients. SHA-256 hashed, shown once on creation, revocable from Project Settings.
+For a detailed breakdown of every major capability — including user stories, key interactions, and technical details — see the **[[Product Features]]** page.
 
 ---
 
@@ -107,6 +89,7 @@ Per-project tokens for external MCP clients. SHA-256 hashed, shown once on creat
 
 | Page | Description |
 |------|-------------|
+| [[Product Features]] | PRD-style breakdown of every major capability — Canvas, Board, Personas, Goals, MCP, Chat, Tokens |
 | [[MCP Integration]] | Setup, tool reference, session lifecycle, Horizon and Goal Events |
 | [[Roadmap]] | Planned features and priorities |
 | [[Architecture]] | Stack, data model, canvas engine, subsystem deep-dives |
