@@ -6,6 +6,8 @@ Nords is **a visual platform** that makes Graph RAG (Graph Retrieval-Augmented G
 
 The name says it: **Nords are graph nodes reimagined as familiar, kanban-like cards.** Each one is a typed, schema-backed data object. Each line between them is a typed, directional relationship with a real value. Together they form a knowledge graph that both humans and AI read natively — no query language, no import step.
 
+**Personas** make the graph personal. Each persona is a cognitive lens — a role definition with its own expertise, priorities, and communication style. Activate the Engineering Lead and the graph reshapes around blockers and dependencies. Switch to the Product Owner and customer-facing features pull to the center. The data doesn't change — the perspective does. And when AI adopts a persona, it inherits the same lens: the same mental models, the same priority weights, the same voice. One graph, as many viewpoints as your team has roles.
+
 You drag cards onto a canvas or a board and draw lines to connect them. You define what exists in your project — features, people, milestones, decisions — and how they relate. But unlike a static tool, every card and every line carries semantic meaning: spatial distance maps to progress, polymorphic property schemas define what data each card holds, and AI fills the gaps you leave.
 
 ---
