@@ -8,9 +8,11 @@
 
 Nords is **a visual loop space** designed to make Graph RAG (Graph Retrieval-Augmented Generation) accessible to everyone, not just database engineers. Inspired by the freeform design of tools like Figma, Nords is built from the ground up for human-in-the-loop AI collaboration.
 
+Rather than treating AI as a search tool or a simple text generator, Nords positions the AI as an active **collaborator**. 
+
 You drag cards onto a canvas and draw lines to connect them. You define what things exist in your project — features, people, milestones, or choices — and how they relate. But unlike a static design tool, every card you place and every line you draw is a live data point. 
 
-This visual layout builds a structured Graph RAG network in real time. It gives your AI teammates a clear, visual map to follow. They can see where they are, what is complete, what is blocked, and what they need to do next. It transforms the AI from a simple search tool into a teammate working on the same page, with you staying in control to guide them.
+This visual layout builds a structured Graph RAG network in real time. It gives your AI collaborator a clear, visual map to follow. They can see where they are, what is complete, what is blocked, and what they need to do next. It transforms the AI into a teammate working on the same page, with you staying in control to guide them.
 
 ---
 
@@ -33,8 +35,10 @@ Nords solves this by bringing three modern AI trends together on a single visual
 ### 1. Visual Graph RAG (Retrieval-Augmented Generation)
 Instead of giving an AI a long document to read, Nords connects your data points in a graph. This is Graph RAG made simple. It helps the AI understand the relationships between your ideas, which makes its answers accurate and prevents it from making mistakes. You build this complex graph visually just by drawing lines.
 
-### 2. Stateful AI Agents
+### 2. Stateful AI Agents (Working How They Should)
 Nords does not treat AI like a simple chatbot. When an AI connects to your canvas, it enters a live **session**. It has a position on the map, a role, and a clear view of its surroundings (its **Horizon**). The AI can navigate from card to card, fill in missing details, and work toward goals.
+
+This balance allows the AI to work exactly how it should: **neither too rigid nor too loose.** Traditional automation forces AI into rigid, hardcoded paths that break easily. Chatbots are too loose and quickly wander off track. Nords creates a flexible playground with clear guardrails. The AI has the freedom to reason creatively, but it is naturally kept on track by the graph's connections, validation rules, and goals.
 
 ### 3. Visual Loop Space (Human-in-the-Loop)
 Nords is built around the human-in-the-loop cycle. You can watch AI agents navigate and update the canvas in real time. If an agent goes off track, you don't have to rewrite a complex prompt. You simply drag a card, disconnect a link, or edit a property. By physically arranging the space, you steer the agent's logic.
