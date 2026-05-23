@@ -1,16 +1,22 @@
 # Nords
 
-> **A visual loop space that makes Graph RAG accessible to everyone.** Inspired by Figma's freedom, built from the ground up for human-in-the-loop AI collaboration. A shared canvas where you shape knowledge, and AI agents run stateful loops alongside you.
+> **A visual platform that makes Graph RAG accessible to everyone.** Built from the ground up for human-in-the-loop AI collaboration. A shared canvas where you shape knowledge, for AI agents. 
+
+[But why is accesiblilty important? It's about making AI smarter - easier]
 
 ---
 
 ## What is Nords?
 
-Nords is **a visual loop space** designed to make Graph RAG (Graph Retrieval-Augmented Generation) accessible to everyone, not just database engineers. Inspired by the freeform design of tools like Figma, Nords is built from the ground up for human-in-the-loop AI collaboration.
+Nords is **a visual space** designed to make Graph RAG (Graph Retrieval-Augmented Generation) accessible to everyone, not just database engineers. Inspired by the freeform design of tools like Figma, Nords is built from the ground up for human-in-the-loop AI collaboration.
 
-Rather than treating AI as a search tool or a simple text generator, Nords positions the AI as an active **collaborator**. 
+[It' a platform - remove reference to figma the point it's easy]
 
-You drag cards onto a canvas and draw lines to connect them. You define what things exist in your project — features, people, milestones, or choices — and how they relate. But unlike a static design tool, every card you place and every line you draw is a live data point. 
+[Reference why it's called Nords - Graph Nodes and Easy Kanban-like cards]
+
+Nords positions the AI as an active **collaborator**. [Yes and a smarter one to boot]
+
+You drag cards onto a canvas [or board[ and draw lines to connect them. You define what things exist in your project — features, people, milestones, or choices — and how they relate. But unlike a static design tool, every card you place and every line you draw is a live data point. [Everything has semantic meaning spacing and polymorphic schemas for data and AI fillings]
 
 This visual layout builds a structured Graph RAG network in real time. It gives your AI collaborator a clear, visual map to follow. They can see where they are, what is complete, what is blocked, and what they need to do next. It transforms the AI into a teammate working on the same page, with you staying in control to guide them.
 
@@ -18,7 +24,8 @@ This visual layout builds a structured Graph RAG network in real time. It gives 
 
 ## The Problem
 
-Teams build valuable knowledge every day, but current tools throw the structure away.
+Teams build valuable knowledge every day, but current tools throw the structure away. [We bury the lede here]
+
 
 Documents are just long pages of text. Spreadsheets are just rows. Task trackers are just lists. None of them show how things actually connect. 
 
@@ -40,10 +47,12 @@ Nords does not treat AI like a simple chatbot. When an AI connects to your canva
 
 This balance allows the AI to work exactly how it should: **neither too rigid nor too loose.** Traditional automation forces AI into rigid, hardcoded paths that break easily. Chatbots are too loose and quickly wander off track. Nords creates a flexible playground with clear guardrails. The AI has the freedom to reason creatively, but it is naturally kept on track by the graph's connections, validation rules, and goals.
 
-### 3. Visual Loop Space (Human-in-the-Loop)
+### 3. Visual Loop Space (Human-in-the-Loop) [Need a better name for this]
+
 Nords is built around the human-in-the-loop cycle. You can watch AI agents navigate and update the canvas in real time. If an agent goes off track, you don't have to rewrite a complex prompt. You simply drag a card, disconnect a link, or edit a property. By physically arranging the space, you steer the agent's logic.
 
-### 4. One Map, Many Lenses
+### 4. One Map, Many Lenses [Talk about the persona tool allowing us to create expertise via mental models and distance as relevance - look at the code]
+
 Because the canvas is backed by real data, you can view your project in different ways. Switch from the canvas to a kanban board, a timeline, or a role-based heatmap instantly. The data stays the same; only the view changes.
 
 ```mermaid
