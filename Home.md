@@ -45,26 +45,24 @@ Nords doesn't treat AI like a chatbot. When an AI connects to your canvas, it en
 This lets AI work exactly how it should: **neither too rigid nor too loose.** Traditional automation forces AI into hardcoded paths that break easily. Chatbots are too loose and wander off track. Nords creates a structured playground with clear guardrails — the AI reasons freely, but the graph's connections, validation rules, and goals keep it on course.
 
 ### 3. Human-in-the-Loop Control
-Nords is built around the human-in-the-loop cycle. You watch AI agents navigate and update the canvas in real time. If an agent goes off track, you don't rewrite a prompt — you drag a card, disconnect a line, or edit a property. By physically rearranging the space, you steer the AI's logic. The canvas is a shared control surface where human intent and AI execution meet.
+Nords is built around the human-in-the-loop cycle — and the interface is designed to make that control feel effortless.
+
+The spatial canvas is an infinite, pannable workspace built on React Flow v12, with custom-rendered edges that carry real data. Semantic zoom reveals progressive detail: zoom out and you see cluster topology and connection density; zoom in and you see full property sheets with inline editing. Three views — graph canvas, kanban board, and persona heatmap — show the same data through different spatial metaphors, and switching between them triggers smooth, physics-based animated transitions ("The Reveal") so you never lose your place.
+
+Because the interface is spatial, steering AI is physical. If an agent goes off track, you don't rewrite a prompt — you drag a card to change its distance value, disconnect a line to remove a relationship, or edit a property to update the data the AI is reading. Every manipulation you make on the canvas is instantly reflected in the AI's Horizon. The canvas isn't just a display layer — it's a shared control surface where human spatial reasoning directly shapes AI behavior.
 
 ### 4. One Map, Many Lenses
-Because the canvas is backed by real data, you can view your project through different lenses — and each lens reshapes what the AI prioritizes.
+Because the canvas is backed by real data, you can view your project through different lenses — and each lens reshapes not just what the AI prioritizes, but **how it thinks.**
 
-**Personas** are the key. Each persona defines a role's expertise through **mental models** (up to five focus areas) and **category weights** (how much each relationship type matters to that role). When you activate a persona, the graph re-renders as a radial heatmap: nords connected by high-priority relationships pull closer to the center, while low-priority items recede to the edges. **Distance becomes relevance.** An engineering lead sees blockers and technical debt front and center. A product owner sees customer-facing features and business value. Same graph, different truth.
+**Personas** are the key. Each persona is a full cognitive profile with three layers:
 
-Switch from the canvas to a kanban board, a persona heatmap, or a goal dependency map instantly. The data stays the same — only the perspective changes. And when AI adopts a persona, it inherits the same priorities, voice, and mental models — making it a role-aware collaborator, not a generic assistant.
+- **Mental models** (up to five) define what the persona *knows about* — its areas of expertise and focus. These are injected into the AI's system prompt, shaping how it reasons, what frameworks it applies, and what questions it asks. An Engineering Lead persona with mental models like "system reliability" and "technical debt prioritization" will reason differently than a Product Owner with "customer value mapping" and "competitive positioning."
+- **Category weights** (−100 to +100 per connection type) define what the persona *cares about.* High weights on "Blocks" and "Depends On" pull blockers to the center of the heatmap; negative weights on "Nice To Have" push those nords to the periphery. The AI's traversal follows the same weights — it visits high-weight connections first, spends more time on high-priority neighborhoods, and deprioritizes low-weight paths.
+- **Temperature and guardrails** define how the persona *communicates.* A conservative compliance persona (low temperature, strict guardrails) gives precise, citation-heavy answers. A creative strategy persona (high temperature, loose guardrails) generates speculative options and provocative framings.
 
-```mermaid
-graph TD
-    A["AI connects to your project"] --> B["Nords computes the Horizon"]
-    B --> C{"AI decides what to do"}
-    C -->|explore| D["Navigate to a related node"]
-    C -->|fill gaps| E["Update missing information"]
-    C -->|shift perspective| F["Switch to a different role"]
-    D --> B
-    E --> B
-    F --> B
-```
+When you activate a persona, the graph re-renders as a radial heatmap: nords connected by high-priority relationships pull closer to the center, while low-priority items recede to the edges. **Distance becomes relevance.** An engineering lead sees blockers and technical debt front and center. A product owner sees customer-facing features and business value. Same graph, fundamentally different reasoning.
+
+Switch from the canvas to a kanban board, a persona heatmap, or a goal dependency map instantly. The data stays the same — only the perspective changes. And when AI adopts a persona, it inherits all three layers: the expertise, the priorities, *and* the voice.
 
 ---
 
@@ -98,9 +96,23 @@ Nords is built for **AI-forward PMs, strategists, and teams outgrowing flat tool
 
 ## How Nords Is Different
 
+The market is splitting into two camps: **AI-integrated project tools** (ClickUp, Notion, Atlassian) that bolt AI onto existing paradigms, and **knowledge graph tools** (Obsidian, Heptabase, Capacities) that structure information but don't connect to AI agents. Nords sits at the intersection — a visual knowledge graph that is also a live AI workspace.
+
+- **vs. Notion AI:** Notion's AI is a powerful layer on top of pages and databases, but it operates on flat document context. It can summarize a page or query a database, but it can't traverse relationships between entities, track its own position, or work toward goals. Nords gives AI a stateful session with spatial awareness — the AI knows where it is, what's nearby, and what's incomplete.
+
+- **vs. Atlassian Rovo:** Rovo leverages Atlassian's Teamwork Graph — 20 years of Jira/Confluence relationship data — which gives it strong organizational context. But that graph is invisible. Users can't see it, shape it, or correct it. Nords makes the graph the primary interface: you see the structure, you drag it, and every change is immediately reflected in the AI's reasoning. Rovo also requires the Atlassian ecosystem; Nords is a standalone platform with MCP for any AI client.
+
+- **vs. Taskade:** Taskade treats projects as a graph with AI agents that "walk" references. But its graph is implicit — built from task hierarchies and links, not explicitly typed relationships with continuous distance values. Nords' connections carry typed semantics, directional arrows, and a 0.0–1.0 distance spectrum with named stages. You can ask "show me everything 70% through the review process" because the connections encode that meaning mathematically.
+
+- **vs. ClickUp Brain:** ClickUp Brain searches across tasks, docs, and chats to answer questions and trigger workflows. It's a retrieval layer over existing project data — powerful for finding things, but it doesn't give AI a spatial model to navigate or a session to maintain state. There's no concept of the AI being "at" a specific work item and seeing its neighborhood.
+
+- **vs. Fibery:** Fibery is the closest architectural cousin — custom entities, custom relations, a connected workspace. But Fibery's AI operates on database views and reports, not a spatial graph. It can generate formulas and analyze data history, but it doesn't have persona-driven traversal, distance-based semantics, or goal-bound sessions. Nords' connections aren't just links — they're measurements.
+
 - **vs. Miro:** Miro is a drawing app. Its connectors are visual lines — they carry no data, no stages, no distance values. You can't ask "show me everything 70% complete" because the lines don't know what 70% means. In Nords, every connection is a typed, queryable data point.
+
 - **vs. Trello:** Trello cards live in exactly one column. Move a card to "In Review" and it stops being "In Progress." In Nords, a single Nord can be at different stages on different relationship types simultaneously — 80% done on the engineering track, 30% on the legal review.
-- **vs. Raw graph databases:** Neo4j and friends are powerful, but they require Cypher or SPARQL to do anything. Nords gives you the same graph structure with a visual canvas anyone can use — and an AI layer that speaks the graph natively via MCP.
+
+- **vs. Raw graph databases (Neo4j, etc.):** Neo4j and friends are powerful, but they require Cypher or SPARQL to do anything. Nords gives you the same graph structure with a visual canvas anyone can use — and an AI layer that speaks the graph natively via MCP. No query language. No database administration.
 
 ## Product Features
 
