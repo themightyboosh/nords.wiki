@@ -16,6 +16,14 @@ Personas also drive AI behavior: when an AI agent adopts a persona, it inherits 
 
 ---
 
+## The Problem
+
+- **Different roles need different views — but share one tool.** An engineering lead cares about blockers and technical debt. A product owner cares about business value and customer impact. In most tools, they either see the same undifferentiated view, or someone builds and maintains separate dashboards that drift out of sync with the real data.
+- **Information gets filtered through hierarchy instead of being directly queryable.** In practice, what a stakeholder sees is shaped by who briefed them, not by the underlying data. A VP gets a summary written by a manager, who got a summary from a team lead. Each layer compresses, edits, and biases the signal. The raw project reality is inaccessible to anyone not working at the lowest level.
+- **AI has no concept of "who's asking."** When an AI assistant answers a question about a project, it treats every question the same regardless of the asker's role. It doesn't know that an engineering lead wants technical depth while an executive wants strategic implications. Every response is a one-size-fits-none compromise.
+
+---
+
 ## User Stories
 
 - **As an engineering lead,** I want to activate my persona and see blockers, technical debt, and status items surface to the center while marketing items recede to the edges.
@@ -31,7 +39,9 @@ Personas also drive AI behavior: when an AI agent adopts a persona, it inherits 
 | Capability | Description |
 |------------|-------------|
 | **Persona profiles** | Each persona has a name, role, background story, motivation, and communication voice — making it useful both as a view filter and as an AI character definition. |
+| **Mental models (focus areas)** | Each persona defines up to **5 focus areas** — concise statements of what this role cares about most. These shape the AI's attention and are surfaced in the Horizon computation. |
 | **Category weights** | Per-connection-type weights (−100 to +100) control how prominently each relationship type surfaces its nords. Positive weights pull nords closer; negative weights push them away. |
+| **Goal weights** | Per-goal weights let personas prioritize which [[Goals]] matter most to their role. These weights influence the AI's planning queue and how prominently goal status appears in the Horizon. |
 | **Radial heatmap layout** | Nords with high-weight connections orbit close to the center; low-weight connections place nords at the periphery. The visual density communicates priority at a glance. |
 | **Instant switching** | Toggle between personas with a single click. The entire graph re-renders to reflect the new role's priorities. |
 | **AI persona adoption** | When an AI agent switches persona, it inherits the weights *and* the voice/motivation — shaping both what it prioritizes and how it communicates. |
@@ -45,11 +55,13 @@ Personas also drive AI behavior: when an AI agent adopts a persona, it inherits 
 1. Navigate to **Project Settings → Personas**
 2. Click "New Persona"
 3. Fill in the profile: Name, Role, Background, Motivation, Voice
-4. Set **category weights** for each Connection Type:
+4. Define up to **5 mental models** (focus areas) — concise statements of what this role prioritizes
+5. Set **category weights** for each Connection Type:
    - `+100` = highest priority (pulls connected nords to center)
    - `0` = neutral
    - `−100` = lowest priority (pushes connected nords to edge)
-5. Save — the persona is now available in the Persona Lens and for AI sessions
+6. Optionally set **goal weights** for each project goal — how much this persona cares about each objective
+7. Save — the persona is now available in the Persona Lens and for AI sessions
 
 ### Activating a Persona
 1. Open the **Persona selector** in the toolbar
@@ -59,17 +71,35 @@ Personas also drive AI behavior: when an AI agent adopts a persona, it inherits 
 
 ### Reading the Heatmap
 | Zone | Meaning |
-|------|---------|
+|------|---------| 
 | **Center ring** | Highest-priority nords — connection types with large positive weights |
 | **Middle ring** | Moderate-priority nords — neutral or low-weight connections |
 | **Outer ring** | Low-priority nords — connection types with negative weights |
 
 ---
 
+## AI Temperature & Guardrails
+
+Personas don't just filter the view — they shape how the AI behaves:
+
+| Persona Setting | Effect on AI |
+|-----------------|-------------|
+| **Voice** | Injected into the system prompt. Controls communication style (e.g., "direct and technical" vs. "strategic and high-level"). |
+| **Motivation** | Provides the AI with a goal orientation — what this persona is trying to achieve, which shapes how it interprets ambiguity. |
+| **Mental models** | The AI focuses its attention on these areas. Up to 5 focus areas keep the AI's reasoning bounded and role-relevant. |
+| **Category weights** | Reshape the Horizon — high-weight connection types surface their nords more prominently, biasing the AI's traversal path. |
+| **Goal weights** | Prioritize which [[Goals]] the AI works toward. A Sales persona might weight "Qualify Lead" at 100 while an Engineering persona weights "Resolve Technical Debt" at 100. |
+
+The combination of bounded focus areas (max 5), weighted connection types, and weighted goals creates **natural guardrails** — the AI operates freely within a well-defined perceptual field rather than being constrained by rigid rules.
+
+---
+
 ## Technical Notes
 
 - Weights are stored per-persona, per-connection-type in the project configuration.
+- Goal weights are stored per-persona, per-goal — independent of category weights.
 - Relevance score per nord = weighted sum of all its connections' category weights for the active persona.
 - The radial layout is computed client-side for instant responsiveness.
-- Persona voice and motivation are injected into the AI system prompt when the persona is active.
-- Switching persona triggers a full Horizon recomputation on the server for any active MCP session.
+- Persona voice, motivation, and mental models are injected into the AI system prompt when the persona is active.
+- Switching persona triggers a full Horizon recomputation on the server for any active [[MCP Integration]] session.
+- Mental models are capped at 5 per persona to prevent attention dilution — both for human readability and AI focus.

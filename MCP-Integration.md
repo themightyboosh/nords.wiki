@@ -4,11 +4,19 @@
 
 ---
 
-## What is MCP?
+## Overview
 
 The [Model Context Protocol](https://modelcontextprotocol.io) is an open standard for connecting AI assistants to external tools and data sources. An MCP server exposes **tools** (callable functions) and **resources** (readable documents) that an AI client can invoke during a conversation.
 
 Nords uses MCP to make your project graph **AI-navigable** — not just readable. An AI session in Nords isn't a text dump; it's a stateful walk through a typed knowledge graph with real-time goal evaluation.
+
+---
+
+## The Problem
+
+- **Connecting AI to project data requires custom plumbing.** Every team that wants an AI agent to understand their work builds a bespoke integration: scrape data from a tool, transform it into a prompt-friendly format, inject it, and hope the model interprets it correctly. There is no reusable protocol for this.
+- **No standard protocol for spatial/graph context.** MCP provides a standard for tools and resources, but most implementations expose flat data — documents, tables, search results. Nords implements MCP as a **graph traversal protocol** with spatial semantics, session state, and goal evaluation — capabilities that don't exist in typical MCP servers.
+- **Context injection is all-or-nothing.** Without progressive disclosure, AI integrations either dump the entire dataset into the context window (flooding it) or provide too little context (starving it). Nords' MCP server exposes a structured traversal architecture — dictionary → topology → detail → neighborhood — that lets the AI build understanding incrementally.
 
 ---
 
@@ -35,6 +43,54 @@ sequenceDiagram
     DB-->>MCP: Completion status + goal events
     MCP-->>AI: goal_events (achieved, blocked, etc.)
 ```
+
+---
+
+## The Nords URI Scheme (Resources)
+
+The MCP server exposes static payload resources via a `nords://` URI scheme:
+
+| URI Pattern | Description |
+|-------------|-------------|
+| `nords://[workspace]/projects` | List all projects in the workspace |
+| `nords://[workspace]/templates` | Global schemas (Nord Types, Connection Types) |
+| `nords://[project]/semantic_dictionary` | The project's ontology — types, stage labels, connection verbs. **Step Zero** for any AI session. |
+| `nords://[project]/snapshots/[id]` | Historical keyframe — an immutable snapshot of the full graph at a point in time |
+| `nords://projects/{project_id}/overview` | Markdown summary of the entire project: nords, connections, goals, goal edges |
+
+---
+
+## The Semantic Dictionary
+
+Before traversing the graph, the AI pulls the **Semantic Dictionary** — the project's "rulebook." This resource acts as Step Zero in the [[AI Integration]] traversal loop.
+
+The dictionary contains:
+
+| Section | Contents |
+|---------|----------|
+| **Project Meta** | Project name, purpose, mode, and configuration |
+| **Nord Lexicon** | All Nord Types with their property schemas, icons, and colors |
+| **Connection Definitions** | All Connection Types with stage labels, verbs, direction defaults, and distance semantics |
+| **Personas** | Available personas with their weights, voice, and focus areas |
+
+By reading the dictionary first, the AI deduces the specific qualitative meaning of the workspace *before* walking the data. This prevents misinterpretation — the AI knows that a `distance_x` of `0.85` on a "Blocks" connection means "Critical Blocker" before it encounters one.
+
+If the user invokes a "Blank Canvas," the AI operates gracefully on minimal context without forcing heavy rigid deductions.
+
+---
+
+## Nord DNA (Portable Context URLs)
+
+Every nord has a unique **Nord DNA** URL. When an AI tool handles a Nord DNA URL via MCP, it delivers a context-rich payload:
+
+| Payload Section | Contents |
+|-----------------|----------|
+| **Nord details** | Full title, description, type, all properties |
+| **1st-degree neighborhood** | All directly connected nords with connection types |
+| **Spatial distances** | Exact `0.0–1.0` values and stage labels for every connection |
+| **Connection descriptions** | Textual descriptions of each relationship |
+
+Nord DNA URLs serve as the viral loop — PMs drop them into IDEs, Slack messages, or AI chat sessions, and any MCP-compatible tool can instantly load the full context of that knowledge node and its surroundings.
 
 ---
 
@@ -157,7 +213,7 @@ The **Horizon** is the core navigation primitive. It answers: *"Given where I am
 }
 ```
 
-The horizon is **persona-weighted** — a Sales Lead persona boosts Status and Blocks connections, so those neighbors appear more prominently than generic references.
+The horizon is **persona-weighted** — a Sales Lead persona boosts Status and Blocks connections, so those neighbors appear more prominently than generic references. See [[Persona Lens]] for how weights are configured.
 
 ---
 
@@ -182,11 +238,16 @@ When you call `nords_update_session_nord`, Nords evaluates all goals bound to th
 | `session_terminated` | An `end_type: terminate` goal was achieved — session should end |
 | `exclusion_triggered` | Completing this goal cancels sibling goals in the same exclusion group |
 
+See [[Goals]] for the full goal lifecycle and DAG canvas.
+
 ---
 
-## Resource
+## Technical Notes
 
-In addition to tools, the MCP server exposes one resource:
-
-**`nords://projects/{project_id}/overview`**  
-A markdown summary of the entire project: name, purpose, mode, all nords, connections, goals, and goal edges. Useful for giving an AI a quick orientation before it starts using tools.
+- Server implementation: `server/src/mcp-server.ts`
+- Session state is maintained server-side; clients are stateless.
+- Horizon computation runs on every tool call that changes position, properties, or persona.
+- Mutable tool access is controlled via a per-project boolean flag in project settings.
+- Access token authentication is checked before any tool execution. See [[Access Tokens]] for token management.
+- Token scopes support Read-Only, Read-Write, and Admin — matching human permission levels (Permission Parity).
+- MCP endpoint URL and Nord DNA base URL are configured in **Project Settings → API & Access**.

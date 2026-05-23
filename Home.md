@@ -1,6 +1,6 @@
 # Nords
 
-> **A visual loop space that makes Graph RAG accessible to everyone.** Built from the ground up for human-in-the-loop AI collaboration. A shared canvas where you shape knowledge, and AI agents run stateful loops alongside you.
+> **A visual loop space that makes Graph RAG accessible to everyone.** Inspired by Figma's freedom, built from the ground up for human-in-the-loop AI collaboration. A shared canvas where you shape knowledge, and AI agents run stateful loops alongside you.
 
 ---
 
@@ -30,7 +30,7 @@ Meanwhile, Graph RAG — the key to giving AI accurate, context-aware memory —
 
 ## The Solution
 
-Nords solves this by bringing three modern AI trends together on a single visual canvas:
+Nords solves this by bringing four capabilities together on a single visual canvas:
 
 ### 1. Visual Graph RAG (Retrieval-Augmented Generation)
 Instead of giving an AI a long document to read, Nords connects your data points in a graph. This is Graph RAG made simple. It helps the AI understand the relationships between your ideas, which makes its answers accurate and prevents it from making mistakes. You build this complex graph visually just by drawing lines.
@@ -60,6 +60,18 @@ graph TD
 
 ---
 
+## Who Is Nords For?
+
+Nords is built for **AI-forward PMs, strategists, and teams outgrowing flat tools.** The day-one user is someone who's already making Trello + Miro + ChatGPT work together with duct tape — pasting context into prompts, manually syncing boards, and wishing the AI could just *see* the project. If you've ever copy-pasted a Kanban board into a chat window so an AI could help you plan, Nords replaces that entire workflow with a single canvas where structure and AI coexist natively.
+
+---
+
+## How Nords Is Different
+
+- **vs. Miro:** Miro is a drawing app. Its connectors are visual lines — they carry no data, no stages, no distance values. You can't ask "show me everything 70% complete" because the lines don't know what 70% means. In Nords, every connection is a typed, queryable data point.
+- **vs. Trello:** Trello cards live in exactly one column. Move a card to "In Review" and it stops being "In Progress." In Nords, a single Nord can be at different stages on different relationship types simultaneously — 80% done on the engineering track, 30% on the legal review.
+- **vs. Raw graph databases:** Neo4j and friends are powerful, but they require Cypher or SPARQL to do anything. Nords gives you the same graph structure with a visual canvas anyone can use — and an AI layer that speaks the graph natively via MCP.
+
 ## Product Features
 
 For a detailed breakdown of every major capability — including user stories, key interactions, and technical details — see the **[[Product Features]]** page.
@@ -74,6 +86,10 @@ For a detailed breakdown of every major capability — including user stories, k
 | [[MCP Integration]] | Setup, tool reference, session lifecycle, Horizon and Goal Events |
 | [[Roadmap]] | Planned features and priorities |
 | [[Architecture]] | Stack, data model, canvas engine, subsystem deep-dives |
+| [[Data Model]] | Nords, Connections, NordTypes, ConnectionTypes — the core graph schema |
+| [[Property Types]] | The 14 supported property field types and their behaviors |
+| [[Templates & Onboarding]] | Project templates, initialization flow, and first-run experience |
+| [[Glossary]] | Canonical definitions for all Nords-specific terminology |
 | [[Development Guide]] | Setup, build, test, contribution workflow |
 | [[API Reference]] | REST endpoints and schema |
 

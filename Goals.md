@@ -14,6 +14,14 @@ Goals have their own dedicated **DAG canvas** — a visual dependency map where 
 
 ---
 
+## The Problem
+
+- **Objectives are tracked manually, disconnected from actual work data.** Teams define goals in one place (OKR tools, slide decks, strategy docs) and track work in another (task boards, spreadsheets). Whether a goal is "done" is a judgment call based on someone's interpretation, not a computed fact grounded in the data.
+- **Decisions about direction disappear.** When a team chooses path A over path B, that decision lives in a meeting note or a Slack thread. There's no structured record of which options were considered, which was chosen, and what that choice cancelled. Months later, no one remembers why path B was abandoned.
+- **AI agents have no finish line.** Without explicit, evaluable goals, AI sessions either run indefinitely or get manually terminated. There's no mechanism for an AI to know when its job is done — it can work, but it can't know when to stop.
+
+---
+
 ## User Stories
 
 - **As a project manager,** I want to define goals that automatically complete when their dependent tasks are finished, so I don't have to manually track milestone status.
@@ -34,6 +42,7 @@ Goals have their own dedicated **DAG canvas** — a visual dependency map where 
 | **Session termination** | A goal can be configured to end the AI session when achieved, enabling scoped, objective-driven AI workflows with a clear finish line. |
 | **Visual DAG canvas** | A dedicated canvas where goals render as circles, nords as rectangles, and dependencies as directed edges — a clear, scannable dependency map. |
 | **Real-time evaluation** | Goal status is evaluated server-side on every property update and included in every Horizon computation for active AI sessions. |
+| **Persona-weighted priority** | Goals can be weighted per [[Persona Lens]], so different roles see and prioritize different objectives. |
 
 ---
 
@@ -50,7 +59,7 @@ Goals have their own dedicated **DAG canvas** — a visual dependency map where 
 ### Reading the Goal DAG
 
 | Shape | Meaning |
-|-------|---------|
+|-------|---------| 
 | ⭕ **Circle** | A goal — the objective |
 | ▭ **Rectangle** | A nord — the work or data that feeds the goal |
 | → **Directed edge** | Dependency — the source must be achieved/filled before the target is actionable |
@@ -75,10 +84,18 @@ Goals have their own dedicated **DAG canvas** — a visual dependency map where 
 
 ---
 
+## Planned: Goal Completion Actions
+
+> [!NOTE]
+> **Goal Completion Actions** are a planned extension that will allow goals to trigger automated side-effects when achieved. Examples include: sending notifications, creating follow-up nords, updating external systems via webhooks, or spawning new AI sessions scoped to downstream goals. This feature is tracked on the [[Roadmap]].
+
+---
+
 ## Technical Notes
 
 - Goal evaluation runs server-side on every property update and is included in the Horizon response.
-- The DAG canvas uses the same React Flow engine as the Spatial Canvas with custom node shapes (circle vs. rectangle).
+- The DAG canvas uses the same React Flow engine as the [[Spatial Canvas]] with custom node shapes (circle vs. rectangle).
 - Exclusion group logic is evaluated atomically — achieving a goal immediately cancels all siblings in the group.
-- Session termination triggers a clean MCP session shutdown with a goal-achieved event.
+- Session termination triggers a clean MCP session shutdown with a goal-achieved event. See [[MCP Integration]] for the `session_terminated` event type.
 - Goals support nested prerequisite chains of arbitrary depth; cycle detection is enforced at creation time.
+- Goal status is included in every [[AI Integration]] Horizon computation, making goals visible and actionable to AI agents at every step.

@@ -6,9 +6,17 @@
 
 ## Overview
 
-Access Tokens enable **external MCP clients** to connect to a Nords project. Any tool that supports the Model Context Protocol — Claude Desktop, Cursor, custom-built agents — can authenticate using a project-scoped token and interact with the graph through the same session-based protocol used by Preview Chat.
+Access Tokens enable **external MCP clients** to connect to a Nords project. Any tool that supports the Model Context Protocol — Claude Desktop, Cursor, custom-built agents — can authenticate using a project-scoped token and interact with the graph through the same session-based protocol used by [[Preview Chat]].
 
 Tokens are designed with security as a first principle: they're scoped to a single project, hashed before storage (SHA-256), shown exactly once at creation, and revocable immediately from Project Settings.
+
+---
+
+## The Problem
+
+- **Sharing AI access means sharing credentials or building custom auth.** When a team wants multiple AI tools to access their project data, they face a choice: share a single set of credentials (security risk) or build a custom authentication layer for each integration (engineering overhead). There is no standard, per-tool token model out of the box.
+- **No granularity between "full access" and "no access."** Most tools offer binary permissions — either the AI can do everything or nothing. Teams need the ability to give some agents read-only access while granting others full mutation rights, scoped per-project with independent revocation.
+- **Compromised credentials have blast radius.** A leaked API key in a typical setup exposes all projects, all data, all operations. Per-project scoping, one-time display, and instant revocation limit the blast radius of any single compromise.
 
 ---
 
@@ -27,6 +35,7 @@ Tokens are designed with security as a first principle: they're scoped to a sing
 | Capability | Description |
 |------------|-------------|
 | **Per-project scoping** | Each token is bound to a single project. No cross-project access — a token for Project A cannot read or modify Project B. |
+| **Scope levels** | Tokens support Read-Only, Read-Write, and Admin scopes — matching human permission levels (Permission Parity). See [[AI Integration]] for how scope maps to tool tiers. |
 | **One-time display** | The plaintext token is shown exactly once at creation. It cannot be retrieved again — if lost, generate a new one. |
 | **SHA-256 hashing** | Tokens are hashed before storage. The server validates by hashing the presented token and comparing against stored hashes. The plaintext is never persisted. |
 | **Instant revocation** | Tokens can be revoked from Project Settings → Access Tokens. Revocation takes effect immediately — the next MCP request with that token is rejected. |
@@ -55,7 +64,7 @@ Configure your MCP client with:
 - **Server URL**: Your Nords project's MCP endpoint
 - **Authentication**: Bearer token (the plaintext token you copied at creation)
 
-The client connects via MCP and receives the same tools, sessions, and Horizon as Preview Chat.
+The client connects via MCP and receives the same tools, sessions, and Horizon as [[Preview Chat]].
 
 ---
 
@@ -66,3 +75,4 @@ The client connects via MCP and receives the same tools, sessions, and Horizon a
 - Token authentication is checked before any MCP tool execution — unauthenticated requests receive no schema or tool information.
 - Revoked tokens are soft-deleted (marked as revoked with a timestamp) for audit trail purposes.
 - Multiple active tokens can exist per project simultaneously for different team members or integrations.
+- Token scope (Read-Only, Read-Write, Admin) controls which [[MCP Integration]] tool tiers are accessible — matching the Permission Parity principle where AI agents have the same permission model as human users.
