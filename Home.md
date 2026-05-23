@@ -1,16 +1,16 @@
 # Nords
 
-> **Figma for knowledge graphs.** A visual canvas where teams build and organize structured knowledge, and where AI agents work alongside them as active partners, not just chatbots.
+> **A visual loop space for knowledge graphs.** Inspired by Figma's freedom, built for human-in-the-loop AI collaboration. A shared canvas where teams structure knowledge, and AI agents run stateful loops alongside them.
 
 ---
 
 ## What is Nords?
 
-Nords is **the simplest way to build a knowledge graph.** If you can use Figma, you can use Nords.
+Nords is **a visual loop space** designed for the age of AI. Inspired by the freeform design of tools like Figma, Nords is built from the ground up for human-and-agent collaboration.
 
-You drag cards onto a canvas and draw lines to connect them. You define what things exist in your project — features, people, milestones, or choices — and how they relate. Nords handles the structure behind the scenes without any code.
+You drag cards onto a canvas and draw lines to connect them. You define what things exist in your project — features, people, milestones, or choices — and how they relate. But unlike a static design tool, every card you place and every line you draw is a live, structured data object. 
 
-Unlike a standard whiteboard, Nords creates a structured map that both you and your AI can understand. Today, AI gets lost in long, flat text files. Nords gives the AI a clear, visual map. This lets the AI see where it is, what is complete, what is blocked, and what it should do next. It transforms the AI from a simple search tool into a teammate working on the same page.
+This creates a shared playground where humans and AI agents run interactive loops together. Today, AI gets lost in long, flat text files. Nords gives the AI a clear, visual map. This lets the AI see where it is, what is complete, what is blocked, and what it should do next. It transforms the AI from a simple search tool into a teammate working on the same page.
 
 ---
 
@@ -36,8 +36,8 @@ Instead of giving an AI a long document to read, Nords connects your data points
 ### 2. Stateful AI Agents
 Nords does not treat AI like a simple chatbot. When an AI connects to your canvas, it enters a live **session**. It has a position on the map, a role, and a clear view of its surroundings (its **Horizon**). The AI can navigate from card to card, fill in missing details, and work toward goals.
 
-### 3. Human-in-the-Loop Collaboration
-Nords is a shared desktop. You can watch the AI work on the canvas in real time. If the AI makes a mistake, you can drag a card, change a connection, or edit a property. You steer the AI visually, keeping humans in control of the workflow.
+### 3. Visual Loop Space (Human-in-the-Loop)
+Nords is built around the human-in-the-loop cycle. You can watch AI agents navigate and update the canvas in real time. If an agent goes off track, you don't have to rewrite a complex prompt. You simply drag a card, disconnect a link, or edit a property. By physically arranging the space, you steer the agent's logic.
 
 ### 4. One Map, Many Lenses
 Because the canvas is backed by real data, you can view your project in different ways. Switch from the canvas to a kanban board, a timeline, or a role-based heatmap instantly. The data stays the same; only the view changes.
