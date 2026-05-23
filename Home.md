@@ -1,69 +1,46 @@
 # Nords
 
-> **Figma for knowledge graphs.** A visual workspace where teams build, manage, and navigate structured knowledge — and where AI agents become true collaborators, not just chatbots.
+> **Figma for knowledge graphs.** A visual canvas where teams build and organize structured knowledge, and where AI agents work alongside them as active partners, not just chatbots.
 
 ---
 
 ## What is Nords?
 
-Nords is **the simplest way to build and work with a knowledge graph.** If you can use Figma, you can use Nords.
+Nords is **the simplest way to build a knowledge graph.** If you can use Figma, you can use Nords.
 
-Drag cards onto a canvas. Draw connections between them. Define what types of things exist in your world — features, people, milestones, decisions — and what relationships matter. That's it. You've just built a knowledge graph, and you didn't write a single line of code.
+You drag cards onto a canvas and draw lines to connect them. You define what things exist in your project — features, people, milestones, or choices — and how they relate. Nords handles the structure behind the scenes without any code.
 
-But here's what makes Nords different from a whiteboard: **everything you create is structured, queryable, and AI-ready.** Your visual canvas is backed by a real typed graph with schemas, relationships, and rules. Switch views and the same knowledge instantly rearranges — a kanban board, a dependency map, a heatmap filtered by role. Every view is a different lens on the same living data.
-
-**Why this matters:** The next leap in AI isn't a better model — it's giving AI better knowledge to work with. Today's AI reads flat documents and guesses at context. Nords gives AI a *structured world* it can navigate — with a sense of where it is, what's complete, what's blocked, and what to do next. The result isn't just smarter answers — it's an AI that can genuinely *collaborate* with you inside the same workspace.
-
-Nords is where **humans and AI meet on the same canvas** — seeing the same knowledge, working the same problems, building understanding together.
+Unlike a standard whiteboard, Nords creates a structured map that both you and your AI can understand. Today, AI gets lost in long, flat text files. Nords gives the AI a clear, visual map. This lets the AI see where it is, what is complete, what is blocked, and what it should do next. It transforms the AI from a simple search tool into a teammate working on the same page.
 
 ---
 
 ## The Problem
 
-Knowledge is the most valuable thing a team produces — and every tool they use throws the structure away.
+Teams build valuable knowledge every day, but current tools throw the structure away.
 
-Spreadsheets capture rows but erase the relationships between them. Notion captures prose but not typed schemas. Jira captures tickets but not the topology that connects them. **The result: knowledge that's technically stored but practically inaccessible** — trapped in formats that neither humans nor AI can truly navigate.
+Documents are just long pages of text. Spreadsheets are just rows. Task trackers are just lists. None of them show how things actually connect. 
 
-And the AI gap is even wider. When today's AI assistants interact with your project data, they receive a static text dump. No sense of position. No concept of what's complete versus incomplete, what's blocked versus ready, or what matters most to the person asking. They can summarize, but they can't *orient.* They can answer questions, but they can't *collaborate.*
+This is a major problem for AI. When you ask an AI assistant to help, it receives a giant, messy dump of text. It has no sense of direction. It cannot tell which tasks are blocked, which milestones are close, or what matters most to your role. It can summarize your project, but it cannot help you run it.
 
-Meanwhile, knowledge graphs — the data structure that *could* solve this — remain locked behind technical barriers. Building one requires a developer. Querying one requires a query language. Working with one day-to-day? Not realistic for most teams.
-
-**Nords exists to break that barrier.** It makes the power of a structured knowledge graph as simple as dragging a card across a canvas — and opens that same graph to AI agents as a navigable, session-aware world they can reason about and act within.
+In the past, building a connected database (a knowledge graph) to solve this was too hard. It required specialized developers and complex code. Most teams simply could not do it.
 
 ---
 
 ## The Solution
 
-Nords solves this with four core ideas — each one simple on its own, transformative together.
+Nords solves this by bringing three modern AI trends together on a single visual canvas:
 
-### 1. Visual-First Graph Building
+### 1. Visual GraphRAG (Retrieval-Augmented Generation)
+Instead of giving an AI a long document to read, Nords connects your data points in a graph. This is called GraphRAG. It helps the AI understand the relationships between your ideas, which makes its answers accurate and prevents it from making mistakes. You build this graph visually just by drawing lines.
 
-You don't learn a query language. You don't configure a database. You **drag cards onto a canvas and draw lines between them.** Define your own vocabulary — what types of things exist (Features, People, Bugs, Milestones) and what kinds of relationships connect them (Blocks, Owns, Depends On). Nords handles the schema, the structure, and the rules behind the scenes.
+### 2. Stateful AI Agents
+Nords does not treat AI like a simple chatbot. When an AI connects to your canvas, it enters a live **session**. It has a position on the map, a role, and a clear view of its surroundings (its **Horizon**). The AI can navigate from card to card, fill in missing details, and work toward goals.
 
-**The experience feels like a design tool. The output is a production-grade knowledge graph.**
+### 3. Human-in-the-Loop Collaboration
+Nords is a shared desktop. You can watch the AI work on the canvas in real time. If the AI makes a mistake, you can drag a card, change a connection, or edit a property. You steer the AI visually, keeping humans in control of the workflow.
 
-### 2. One Graph, Many Views
-
-Every relationship in Nords carries meaning — not just "A connects to B" but *how far along* that relationship is. A feature's status, a task's priority, a milestone's progress — all encoded as a simple value that drives every view automatically.
-
-- **Canvas View** — freeform spatial layout, like a whiteboard with superpowers
-- **Board View** — kanban columns, generated from any relationship type
-- **Persona Lens** — a role-filtered heatmap that shows what matters most to *you*
-- **Goal Map** — a dependency graph of objectives and the work that feeds them
-
-Switch views instantly. No data duplication. No re-entry. The same knowledge, reshaped for the question you're asking right now.
-
-### 3. Role-Based Perspectives
-
-Different roles care about different things. An engineering lead needs blockers and status. A product owner needs business value and dependencies. A designer needs user flows and edge cases.
-
-Nords lets you define **Personas** — named viewpoints with weighted priorities. Activate a persona and the entire graph reweights: what matters surfaces, what doesn't recedes. One workspace serves every stakeholder without anyone stepping on each other's view.
-
-### 4. AI That Navigates, Not Just Responds
-
-When an AI agent connects to Nords, it doesn't receive a data dump — it enters a **session.** It has a position in the graph, a role, and a real-time view of what's around it, what's complete, and what's blocked. At every step, Nords computes a **Horizon** — the answer to *"What should I do next?"*
-
-The AI moves through your knowledge the way a team member would: visiting nodes, filling in gaps, evaluating goals, switching perspectives. It's not generating text about your project — it's **working inside it.**
+### 4. One Map, Many Lenses
+Because the canvas is backed by real data, you can view your project in different ways. Switch from the canvas to a kanban board, a timeline, or a role-based heatmap instantly. The data stays the same; only the view changes.
 
 ```mermaid
 graph TD
