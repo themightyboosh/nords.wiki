@@ -58,18 +58,6 @@ Switch from the canvas to a kanban board, a persona heatmap, or a goal dependenc
 
 ---
 
-## Project Modes
-
-Every Nords project operates in one of three modes that control the balance between AI freedom and structure: **Explore** (pure knowledge graph), **Collect** (graph + structured data capture), and **Guided** (graph + goals + DAG orchestration). See [[Projects]] for the full breakdown.
-
----
-
-## MCP Access
-
-Nords exposes 20+ tools to any AI client through the Model Context Protocol, organized in three tiers: Read-Only, Session, and Mutable. See [[MCP Integration]] for the full tool reference, setup guide, and session lifecycle.
-
----
-
 ## Nords in Action
 
 ### Managing an Engineering Project
@@ -118,38 +106,28 @@ The market is splitting into two camps: **AI-integrated project tools** (ClickUp
 
 - **vs. Raw graph databases (Neo4j, etc.):** Neo4j and friends are powerful, but they require Cypher or SPARQL to do anything. Nords gives you the same graph structure with a visual canvas anyone can use, plus an AI layer that speaks the graph natively via MCP. No query language. No database administration.
 
-## Product Features
-
-For a detailed breakdown of every major capability, including user stories, key interactions, and technical details, see the **[[Product Features]]** page.
-
 ---
 
-## Documentation
+## Features
 
-| Page | Description |
-|------|-------------|
-| [[Product Features]] | PRD-style breakdown of every major capability: Canvas, Board, Personas, Goals, MCP, Chat, Tokens |
-| [[MCP Integration]] | Setup, tool reference, session lifecycle, Horizon and Goal Events |
-| [[Projects]] | Project modes, settings, and the determinism dial between Explore, Collect, and Guided |
-| [[Roadmap]] | Planned features and priorities |
-| [[Architecture]] | Stack, data model, canvas engine, subsystem deep-dives |
-| [[Data Model]] | Nords, Connections, NordTypes, ConnectionTypes: the core graph schema |
-| [[Property Types]] | The 14 supported property field types and their behaviors |
-| [[Templates & Onboarding]] | Project templates, initialization flow, and first-run experience |
-| [[Glossary]] | Canonical definitions for all Nords-specific terminology |
-| [[Development Guide]] | Setup, build, test, contribution workflow |
-| [[API Reference]] | REST endpoints and schema |
+### Current
 
----
+- [[Spatial Canvas]] — Infinite, freeform graph canvas where cards and connections come to life
+- [[Board View]] — Dynamic kanban boards generated from any relationship type
+- [[Persona Lens]] — Role-filtered heatmap that reshapes the graph around what matters to a given stakeholder
+- [[Goals]] — Property-bound objectives with prerequisite chains and a dedicated dependency map
+- [[Projects]] — Three project modes (Explore, Collect, Guided) that control how deterministic the AI behaves
+- [[AI Integration]] — Session-based MCP server that gives AI agents a sense of place, progress, and purpose
+- [[MCP Integration]] — Full tool reference, setup guide, URI scheme, and session lifecycle
+- [[Preview Chat]] — Built-in conversational AI with a Dev Mode inspector for debugging
+- [[Access Tokens]] — Per-project authentication tokens for connecting external MCP clients
+- [[Data Model]] — Nords, Connections, NordTypes, ConnectionTypes: the core graph schema
+- [[Property Types]] — 14 supported property field types and their behaviors
+- [[Templates and Onboarding]] — Project templates, initialization flow, and first-run experience
 
-## Tech Stack
+### Planned
 
-| Layer | Technology |
-|-------|-----------|
-| Frontend | React 19, Vite, React Flow v12, TypeScript |
-| Backend | Node.js, Express, TypeScript |
-| Database | PostgreSQL (JSONB for dynamic properties) |
-| Auth | Firebase Authentication |
-| AI | Gemini via Firebase AI Logic |
-| Protocol | Model Context Protocol (MCP) SDK |
-| Hosting | Firebase App Hosting + Cloud Run |
+- [[Ingest Pipeline]] — Auto-create Nords and Connections from external sources (Jira, GitHub, transcripts, CSV)
+- [[Wormholes]] — Cross-project Connections with Ghost Nords and tension propagation
+- [[Goal Completion Actions]] — Automated side-effects on goal achievement: notifications, webhooks, downstream activation
+
