@@ -1,6 +1,6 @@
 # Nords
 
-> **A visual loop space that makes Graph RAG accessible to everyone.** Inspired by Figma's freedom, built from the ground up for human-in-the-loop AI collaboration. A shared canvas where you shape knowledge, and AI agents run stateful loops alongside you.
+> **A visual loop space that makes Graph RAG accessible to everyone.** Built from the ground up for human-in-the-loop AI collaboration. A shared canvas where you shape knowledge, and AI agents run stateful loops alongside you.
 
 ---
 
