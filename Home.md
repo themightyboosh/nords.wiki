@@ -58,78 +58,15 @@ Switch from the canvas to a kanban board, a persona heatmap, or a goal dependenc
 
 ---
 
-## Three Project Modes
+## Project Modes
 
-Every Nords project operates in one of three modes. The mode determines how much structure the AI session carries, from freeform exploration to goal-driven workflows. You choose the mode when creating a project and can change it as the project matures.
-
-### Explore Mode
-**The knowledge graph, pure and simple.** AI connects via MCP and navigates the graph freely: reading nords, traversing connections, switching personas. No properties are tracked, no completion is measured, no session ends automatically. The AI is a reader and a navigator.
-
-**Use when:** You're mapping a new domain, brainstorming, building the graph structure itself, or using Nords as a queryable knowledge base. The graph is the product.
-
-**What happens under the hood:** `initializeSessionGoals` skips entirely. No session goals are created. The AI has full read access to the graph but no completion targets.
-
-### Collect Mode
-**The knowledge graph plus structured data capture.** An implicit goal auto-generates and binds to every required MCP property across every Nord in the project. The AI's job isn't just to navigate; it's to fill in what's missing. Session completion is measured as a percentage: how many required fields are filled across all tracked nords.
-
-**Use when:** You need to gather structured information: stakeholder interviews, requirements capture, audits, intake forms. The graph defines what you need to know; the AI conducts the conversation to collect it.
-
-**What happens under the hood:** `ensureImplicitGoal` creates a single goal called "Complete All Required Fields." Every required MCP property on every Nord is automatically in scope. The AI's Horizon surfaces a `planning_queue` of incomplete nords, and `nords_update_session_nord` saves properties incrementally as the conversation progresses. When all required fields are filled, the implicit goal completes.
-
-### Guided Mode
-**The full system: knowledge graph, data capture, and explicit goal orchestration.** You define your own goals, bind them to specific properties on specific nords, chain them in a prerequisite DAG, group them in exclusion sets, and attach session-terminating behavior. The AI doesn't just collect data; it works toward objectives.
-
-**Use when:** You have a multi-phase workflow with dependencies, gates, and branching paths. Sprint planning → review → retro. Qualification → proposal → close. Requirements → design → build. Each phase is a goal; the DAG defines the sequence.
-
-**What happens under the hood:** `initializeSessionGoals` creates session goals for every explicit goal in the project. Root goals (no incoming DAG edges) start as `active`; gated goals start as `pending`. When bound properties are filled, `evaluateGoals` fires, completing goals, activating children, cancelling excluded siblings, and triggering session termination when a goal with `end_type` is achieved. Goal events (`goal_completed`, `goal_activated`, `goal_cancelled`, `session_terminating`) flow back to the AI inline with every property save.
+Every Nords project operates in one of three modes that control the balance between AI freedom and structure: **Explore** (pure knowledge graph), **Collect** (graph + structured data capture), and **Guided** (graph + goals + DAG orchestration). See [[Projects]] for the full breakdown.
 
 ---
 
 ## MCP Access
 
-Nords exposes its graph to any AI client through the **Model Context Protocol (MCP)**, a TypeScript server with 20+ tools organized in three tiers:
-
-### Tier 1: Read-Only
-The graph as a queryable knowledge base. Any AI client can connect and read.
-
-| Tool | Purpose |
-|------|---------|
-| `nords_get_briefing` | Cold-start composite: dictionary + horizon + goals in one call |
-| `nords_get_dictionary` | Full project ontology: all NordTypes, ConnectionTypes, Personas |
-| `nords_get_horizon` | Session position, persona-weighted neighbors, completion %, predicted path |
-| `nords_get_graph` | Complete graph dump: all nords, connections, types |
-| `nords_get_nord` | Single Nord with full properties |
-| `nords_query_nords` | Search by type name and/or title substring |
-| `nords_get_connections` | All connections to/from a specific Nord |
-| `nords_get_session_state` | Full session state: position, session nords, traversal history |
-| `nords_get_incomplete_nords` | Nords with unfilled required properties |
-| `nords_get_goals` | All project goals with property bindings and DAG edges |
-| `nords_get_analytics` | Aggregate analytics: session counts, traversal stats, top-visited nords |
-
-### Tier 2: Session
-Stateful navigation and data capture. The AI maintains position, traverses the graph, and saves collected properties.
-
-| Tool | Purpose |
-|------|---------|
-| `nords_traverse_connection` | Move to a connected Nord; returns updated Horizon |
-| `nords_update_session_nord` | Save collected properties; validates against schema, triggers goal evaluation |
-| `nords_visit_nord` | Log a visit event with optional before/after property snapshots |
-| `nords_switch_persona` | Change the active Persona lens; returns reweighted Horizon |
-
-### Tier 3: Mutable
-Full write access: create, update, and delete Nords and Connections. Controlled by the project-level `mcp_mutable` flag.
-
-| Tool | Purpose |
-|------|---------|
-| `nords_create_nord` | Create a new Nord of a given type |
-| `nords_update_nord` | Update title or properties on an existing Nord |
-| `nords_delete_nord` | Soft-delete a Nord |
-| `nords_create_connection` | Create a typed connection between two Nords |
-| `nords_update_connection` | Update distance, direction, or properties on a connection |
-| `nords_delete_connection` | Soft-delete a connection |
-| `nords_reset_session` | Abandon the current session and start fresh |
-
-Any MCP-compatible client (Claude Desktop, Cursor, custom agents) connects via stdio transport with two environment variables: `DATABASE_URL` and `PROJECT_ID`. Web-based access uses per-project **Access Tokens** (SHA-256 hashed, show-once, revokable) for the built-in Preview Chat.
+Nords exposes 20+ tools to any AI client through the Model Context Protocol, organized in three tiers: Read-Only, Session, and Mutable. See [[MCP Integration]] for the full tool reference, setup guide, and session lifecycle.
 
 ---
 
@@ -193,6 +130,7 @@ For a detailed breakdown of every major capability, including user stories, key 
 |------|-------------|
 | [[Product Features]] | PRD-style breakdown of every major capability: Canvas, Board, Personas, Goals, MCP, Chat, Tokens |
 | [[MCP Integration]] | Setup, tool reference, session lifecycle, Horizon and Goal Events |
+| [[Projects]] | Project modes, settings, and the determinism dial between Explore, Collect, and Guided |
 | [[Roadmap]] | Planned features and priorities |
 | [[Architecture]] | Stack, data model, canvas engine, subsystem deep-dives |
 | [[Data Model]] | Nords, Connections, NordTypes, ConnectionTypes: the core graph schema |
