@@ -1,59 +1,58 @@
 # Nords
 
-> **A visual platform that makes Graph RAG accessible to everyone.** Built from the ground up for human-in-the-loop AI collaboration. A shared canvas where you shape knowledge, for AI agents. 
+> **A visual platform that makes Graph RAG accessible to everyone.** Built from the ground up for human-in-the-loop AI collaboration. A shared canvas where you shape knowledge, and AI agents work alongside you — smarter, because they can actually see the structure.
 
-[But why is accesiblilty important? It's about making AI smarter - easier]
+Accessibility isn't about dumbing things down. It's about making AI **smarter**. When anyone on a team — not just database engineers — can build a structured knowledge graph by dragging cards and drawing lines, the AI gets richer context, faster. The easier it is for humans to structure their thinking, the more intelligent the AI becomes. That's the loop.
 
 ---
 
 ## What is Nords?
 
-Nords is **a visual space** designed to make Graph RAG (Graph Retrieval-Augmented Generation) accessible to everyone, not just database engineers. Inspired by the freeform design of tools like Figma, Nords is built from the ground up for human-in-the-loop AI collaboration.
+Nords is **a visual platform** that makes Graph RAG (Graph Retrieval-Augmented Generation) accessible to everyone. No query languages, no database engineering, no configuration files. You think in relationships — Nords lets you draw them.
 
-[It' a platform - remove reference to figma the point it's easy]
+The name comes from what you're building: **graph nodes, reimagined as easy-to-use cards.** Nodes → Nords. Each one is a typed, schema-backed data object. Each line between them is a typed, directional relationship with a real value. Together they form a knowledge graph that both humans and AI can read natively.
 
-[Reference why it's called Nords - Graph Nodes and Easy Kanban-like cards]
+Nords positions AI as an active **collaborator** — and a smarter one, because it's working with structured context instead of guessing from text dumps.
 
-Nords positions the AI as an active **collaborator**. [Yes and a smarter one to boot]
+You drag cards onto a canvas or a board and draw lines to connect them. You define what exists in your project — features, people, milestones, decisions — and how they relate. But unlike a static tool, every card and every line carries semantic meaning: spatial distance maps to progress, polymorphic property schemas define what data each card holds, and AI fills the gaps you leave.
 
-You drag cards onto a canvas [or board[ and draw lines to connect them. You define what things exist in your project — features, people, milestones, or choices — and how they relate. But unlike a static design tool, every card you place and every line you draw is a live data point. [Everything has semantic meaning spacing and polymorphic schemas for data and AI fillings]
-
-This visual layout builds a structured Graph RAG network in real time. It gives your AI collaborator a clear, visual map to follow. They can see where they are, what is complete, what is blocked, and what they need to do next. It transforms the AI into a teammate working on the same page, with you staying in control to guide them.
+This visual layout builds a structured Graph RAG network in real time. It gives your AI collaborator a clear map to follow. It can see where it is, what's complete, what's blocked, and what it needs to do next. It transforms AI from a text generator into a teammate working on the same page — with you staying in control.
 
 ---
 
 ## The Problem
 
-Teams build valuable knowledge every day, but current tools throw the structure away. [We bury the lede here]
+The biggest bottleneck in AI isn't the model — it's the context.
 
+When you ask an AI assistant to help with your project, it receives a giant, messy dump of text. It has no sense of direction. It cannot tell which tasks are blocked, which milestones are close, or what matters most to your role. It can summarize, but it cannot *navigate*. It can answer questions, but it cannot *work*.
 
-Documents are just long pages of text. Spreadsheets are just rows. Task trackers are just lists. None of them show how things actually connect. 
+This happens because current tools throw structure away. Documents are long pages of prose. Spreadsheets are disconnected rows. Task trackers are flat lists. None of them capture how things actually connect. The relationships between ideas — what blocks what, who owns what, what depends on what — exist only in people's heads, shared through meetings, lost in chat threads, filtered through hierarchy.
 
-This is a major problem for AI. When you ask an AI assistant to help, it receives a giant, messy dump of text. It has no sense of direction. It cannot tell which tasks are blocked, which milestones are close, or what matters most to your role. It can summarize your project, but it cannot help you run it.
-
-Meanwhile, Graph RAG — the key to giving AI accurate, context-aware memory — remains locked behind technical walls. Building one requires database engineers and query languages. Working with one day-to-day is impossible for non-technical teams.
+Graph RAG solves this by giving AI a structured graph to reason over instead of raw text. But building a graph RAG system today requires database engineers and query languages. Working with one day-to-day is impossible for non-technical teams. The technology exists — the accessibility doesn't.
 
 ---
 
 ## The Solution
 
-Nords solves this by bringing four capabilities together on a single visual canvas:
+Nords brings four capabilities together on a single visual canvas:
 
-### 1. Visual Graph RAG (Retrieval-Augmented Generation)
-Instead of giving an AI a long document to read, Nords connects your data points in a graph. This is Graph RAG made simple. It helps the AI understand the relationships between your ideas, which makes its answers accurate and prevents it from making mistakes. You build this complex graph visually just by drawing lines.
+### 1. Visual Graph RAG
+Instead of giving AI a long document to read, Nords connects your data points in a structured graph. This is Graph RAG made simple — you build it visually by drawing lines. The AI understands the relationships between your ideas, which makes its answers accurate, grounded, and contextually aware.
 
-### 2. Stateful AI Agents (Working How They Should)
-Nords does not treat AI like a simple chatbot. When an AI connects to your canvas, it enters a live **session**. It has a position on the map, a role, and a clear view of its surroundings (its **Horizon**). The AI can navigate from card to card, fill in missing details, and work toward goals.
+### 2. Stateful AI Agents
+Nords doesn't treat AI like a chatbot. When an AI connects to your canvas, it enters a live **session**. It has a position on the map, a role, and a clear view of its surroundings (its **Horizon**). The AI navigates from card to card, fills in missing details, and works toward goals.
 
-This balance allows the AI to work exactly how it should: **neither too rigid nor too loose.** Traditional automation forces AI into rigid, hardcoded paths that break easily. Chatbots are too loose and quickly wander off track. Nords creates a flexible playground with clear guardrails. The AI has the freedom to reason creatively, but it is naturally kept on track by the graph's connections, validation rules, and goals.
+This lets AI work exactly how it should: **neither too rigid nor too loose.** Traditional automation forces AI into hardcoded paths that break easily. Chatbots are too loose and wander off track. Nords creates a structured playground with clear guardrails — the AI reasons freely, but the graph's connections, validation rules, and goals keep it on course.
 
-### 3. Visual Loop Space (Human-in-the-Loop) [Need a better name for this]
+### 3. Human-in-the-Loop Control
+Nords is built around the human-in-the-loop cycle. You watch AI agents navigate and update the canvas in real time. If an agent goes off track, you don't rewrite a prompt — you drag a card, disconnect a line, or edit a property. By physically rearranging the space, you steer the AI's logic. The canvas is a shared control surface where human intent and AI execution meet.
 
-Nords is built around the human-in-the-loop cycle. You can watch AI agents navigate and update the canvas in real time. If an agent goes off track, you don't have to rewrite a complex prompt. You simply drag a card, disconnect a link, or edit a property. By physically arranging the space, you steer the agent's logic.
+### 4. One Map, Many Lenses
+Because the canvas is backed by real data, you can view your project through different lenses — and each lens reshapes what the AI prioritizes.
 
-### 4. One Map, Many Lenses [Talk about the persona tool allowing us to create expertise via mental models and distance as relevance - look at the code]
+**Personas** are the key. Each persona defines a role's expertise through **mental models** (up to five focus areas) and **category weights** (how much each relationship type matters to that role). When you activate a persona, the graph re-renders as a radial heatmap: nords connected by high-priority relationships pull closer to the center, while low-priority items recede to the edges. **Distance becomes relevance.** An engineering lead sees blockers and technical debt front and center. A product owner sees customer-facing features and business value. Same graph, different truth.
 
-Because the canvas is backed by real data, you can view your project in different ways. Switch from the canvas to a kanban board, a timeline, or a role-based heatmap instantly. The data stays the same; only the view changes.
+Switch from the canvas to a kanban board, a persona heatmap, or a goal dependency map instantly. The data stays the same — only the perspective changes. And when AI adopts a persona, it inherits the same priorities, voice, and mental models — making it a role-aware collaborator, not a generic assistant.
 
 ```mermaid
 graph TD
@@ -71,7 +70,7 @@ graph TD
 
 ## Who Is Nords For?
 
-Nords is built for **AI-forward PMs, strategists, and teams outgrowing flat tools.** The day-one user is someone who's already making Trello + Miro + ChatGPT work together with duct tape — pasting context into prompts, manually syncing boards, and wishing the AI could just *see* the project. If you've ever copy-pasted a Kanban board into a chat window so an AI could help you plan, Nords replaces that entire workflow with a single canvas where structure and AI coexist natively.
+Nords is built for **AI-forward PMs, strategists, and teams outgrowing flat tools.** The day-one user is someone already making Trello + Miro + ChatGPT work together with duct tape — pasting context into prompts, manually syncing boards, and wishing the AI could just *see* the project. If you've ever copy-pasted a Kanban board into a chat window so an AI could help you plan, Nords replaces that entire workflow with a single canvas where structure and AI coexist natively.
 
 ---
 
@@ -107,7 +106,7 @@ For a detailed breakdown of every major capability — including user stories, k
 ## Tech Stack
 
 | Layer | Technology |
-|-------|-----------|
+|-------|-----------| 
 | Frontend | React 19, Vite, React Flow v12, TypeScript |
 | Backend | Node.js, Express, TypeScript |
 | Database | PostgreSQL (JSONB for dynamic properties) |
