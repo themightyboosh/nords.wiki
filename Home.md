@@ -68,6 +68,28 @@ graph TD
 
 ---
 
+## Nords in Action
+
+### Managing an Engineering Project
+A team lead creates Nord types for Features, Bugs, and Team Members. Connection types define "Blocks," "Assigned To," and "Depends On" — each with stage labels mapping to the team's workflow (Backlog → Sprint → Review → Shipped). The board view becomes a live kanban driven by `distance_x`. When a developer drags a Bug from "Sprint" to "Review," the AI — running a session with the Engineering Lead persona — sees the horizon shift, checks for unblocked downstream Features, and flags that a release goal is now 80% complete. No standups needed to know the state of the sprint.
+
+### Running Stakeholder Interviews
+A product researcher sets up a project with Nord types for Stakeholders, Quotes, Themes, and Insights. The AI enters a session using Nords' built-in ethnographic interview prompt — Grand Tour questions, probing follow-ups, laddering techniques — and navigates from Stakeholder to Stakeholder, filling in properties as the researcher feeds it interview transcripts. As Quotes accumulate, the AI draws connections to Themes. Switch to the Persona lens as a Product Owner and the heatmap reshapes: high-value customer themes pull to the center, edge cases recede. The graph doesn't just store the research — it *synthesizes* it.
+
+### Mapping a Competitive Landscape
+A strategy team models competitors, market segments, capabilities, and differentiators as Nords. Connections capture "Competes With," "Targets Segment," and "Lacks Capability" — each with distance values reflecting strength of overlap. The AI traverses the graph and surfaces: *"Three competitors target Enterprise Healthcare but none offer real-time collaboration — this is your gap."* Switch the board to the "Differentiator" connection type, and the team sees exactly where they're unique versus undifferentiated, organized as columns rather than a tangled diagram.
+
+### Qualifying a Sales Pipeline
+A sales team defines Nord types for Deals, Contacts, Objections, and Success Criteria. Connection types include "Decision Maker," "Champion," and "Blocker" with stages from Cold → Warm → Committed. A Goal binds to four required properties on each Deal: Budget Confirmed, Timeline Agreed, Technical Fit Verified, Decision Maker Identified. The AI enters a session scoped to the "Qualify Pipeline" goal. It walks from Deal to Deal, checks which required properties are empty, and asks targeted questions: *"Deal 'Acme Rollout' is missing Decision Maker and Budget. Should I draft a discovery call agenda targeting those gaps?"* When all four properties are filled, the goal auto-completes.
+
+### Onboarding New Team Members
+A manager creates a project template called "Team Onboarding" with Nord types for Systems, Processes, People, and Tribal Knowledge. Each System Nord has properties for access URL, owner, and gotchas. The new hire opens the canvas and sees the full landscape of what they need to learn, connected by "Requires Access To," "Reports To," and "Ask About." The AI, using a Mentor persona, navigates the graph with them: *"You've completed Systems Setup. Next, you need to meet Sarah Chen — she owns the deployment pipeline and can explain why we skip staging for hotfixes."* As the new hire fills in "Completed" properties, the onboarding goal tracks progress automatically. No checklist doc. No "ask around."
+
+### Compliance and Policy Mapping
+A legal team models Regulations, Internal Policies, Controls, and Evidence as Nords. Connections define "Satisfies," "Conflicts With," and "Audited By." Each Control has a required property: last audit date. The AI enters a session with the Compliance Officer persona — category weights tuned to prioritize "Conflicts With" and "Audited By" over lower-risk connections. It surfaces: *"Control C-14 (Data Retention) was last audited 11 months ago. Two regulations it satisfies have been updated since. Flagging for review."* The goal "Annual Audit Readiness" tracks completion across all Controls. The graph becomes the living compliance map — not a spreadsheet someone updates quarterly and nobody trusts.
+
+---
+
 ## Who Is Nords For?
 
 Nords is built for **AI-forward PMs, strategists, and teams outgrowing flat tools.** The day-one user is someone already making Trello + Miro + ChatGPT work together with duct tape — pasting context into prompts, manually syncing boards, and wishing the AI could just *see* the project. If you've ever copy-pasted a Kanban board into a chat window so an AI could help you plan, Nords replaces that entire workflow with a single canvas where structure and AI coexist natively.
