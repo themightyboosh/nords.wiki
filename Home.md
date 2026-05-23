@@ -10,6 +10,8 @@ The name says it: **Nords are graph nodes reimagined as familiar, kanban-like ca
 
 You drag cards onto a canvas or a board and draw lines to connect them. You define what exists in your project — features, people, milestones, decisions — and how they relate. But unlike a static tool, every card and every line carries semantic meaning: spatial distance maps to progress, polymorphic property schemas define what data each card holds, and AI fills the gaps you leave.
 
+Most tools split these jobs apart: you define your data model in one place, collect information in another, and build dashboards in a third. In Nords, **all three happen on the same surface.** The schema you design is the form the AI uses to collect data, and the graph you build is the dashboard your team reads. When a developer drags a card from "In Progress" to "Review," that gesture writes a `distance_x` value to the connection — and that value is what the board view reads to render columns, what the AI's Horizon reads to prioritize next steps, and what the goal engine reads to track completion. There is no sync step, no export, no "generate report." The act of building the project *is* the deliverable.
+
 ---
 
 ## The Problem
