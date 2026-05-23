@@ -1,8 +1,8 @@
 # Nords
 
-> **A visual platform that makes Graph RAG accessible to everyone.** Built from the ground up for human-in-the-loop AI collaboration. A shared canvas where you shape knowledge, and AI agents work alongside you — smarter, because they can actually see the structure. [Need to elegantly explain what Graph RAG is]
+> **A visual platform for building knowledge graphs that humans and AI can both read.** Built from the ground up for human-in-the-loop collaboration — a shared canvas where your team's expertise becomes structured, queryable, and compounding.
 
-Nords is about making AI **smarter** and more capable of capturing and using expertise or specialized knowlege. When anyone — not just database engineers — can build a structured knowledge graph by dragging familiar cards and drawing lines, the AI gets richer context, faster. The easier it is for humans to structure their thinking, the more intelligent the AI becomes. [and the ability to work together] That's the loop.
+Most AI tools are bottlenecked by context. They get raw text and guess. **Graph RAG** (Retrieval-Augmented Generation over a graph) fixes this by giving AI a structured map of relationships to reason over — not just documents to summarize. The problem is that building a graph RAG system today requires database engineers. Nords makes it visual: drag cards, draw lines, and the graph builds itself. The easier it is for your team to structure what they know, the smarter every AI agent in your stack becomes — and the better they work together.
 
 ---
 
@@ -10,7 +10,7 @@ Nords is about making AI **smarter** and more capable of capturing and using exp
 
 Nords is **a visual platform** that makes Graph RAG (Graph Retrieval-Augmented Generation) accessible to everyone. No query languages, no database engineering, no configuration files. You think in relationships — Nords lets you draw them.
 
-The name comes from what you're building: **graph nodes, kanban-like cards.** Nodes + Cards → Nords. Each one is a typed, schema-backed data object. Each line between them is a typed, directional relationship with a real value. Together they form a knowledge graph that both humans and AI can read natively.
+The name says it: **Nords are graph nodes reimagined as familiar, kanban-like cards.** Each one is a typed, schema-backed data object. Each line between them is a typed, directional relationship with a real value. Together they form a knowledge graph that both humans and AI read natively — no query language, no import step.
 
 Nords positions AI as an active **collaborator** — and a smarter one, because it's working with structured context instead of guessing from text dumps.
 
