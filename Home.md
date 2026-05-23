@@ -1,16 +1,16 @@
 # Nords
 
-> **A visual loop space for knowledge graphs.** Inspired by Figma's freedom, built for human-in-the-loop AI collaboration. A shared canvas where teams structure knowledge, and AI agents run stateful loops alongside them.
+> **A visual loop space that makes Graph RAG accessible to everyone.** Inspired by Figma's freedom, built from the ground up for human-in-the-loop AI collaboration. A shared canvas where you shape knowledge, and AI agents run stateful loops alongside you.
 
 ---
 
 ## What is Nords?
 
-Nords is **a visual loop space** designed for the age of AI. Inspired by the freeform design of tools like Figma, Nords is built from the ground up for human-and-agent collaboration.
+Nords is **a visual loop space** designed to make Graph RAG (Graph Retrieval-Augmented Generation) accessible to everyone, not just database engineers. Inspired by the freeform design of tools like Figma, Nords is built from the ground up for human-in-the-loop AI collaboration.
 
-You drag cards onto a canvas and draw lines to connect them. You define what things exist in your project — features, people, milestones, or choices — and how they relate. But unlike a static design tool, every card you place and every line you draw is a live, structured data object. 
+You drag cards onto a canvas and draw lines to connect them. You define what things exist in your project — features, people, milestones, or choices — and how they relate. But unlike a static design tool, every card you place and every line you draw is a live data point. 
 
-This creates a shared playground where humans and AI agents run interactive loops together. Today, AI gets lost in long, flat text files. Nords gives the AI a clear, visual map. This lets the AI see where it is, what is complete, what is blocked, and what it should do next. It transforms the AI from a simple search tool into a teammate working on the same page.
+This visual layout builds a structured Graph RAG network in real time. It gives your AI teammates a clear, visual map to follow. They can see where they are, what is complete, what is blocked, and what they need to do next. It transforms the AI from a simple search tool into a teammate working on the same page, with you staying in control to guide them.
 
 ---
 
@@ -22,7 +22,7 @@ Documents are just long pages of text. Spreadsheets are just rows. Task trackers
 
 This is a major problem for AI. When you ask an AI assistant to help, it receives a giant, messy dump of text. It has no sense of direction. It cannot tell which tasks are blocked, which milestones are close, or what matters most to your role. It can summarize your project, but it cannot help you run it.
 
-In the past, building a connected database (a knowledge graph) to solve this was too hard. It required specialized developers and complex code. Most teams simply could not do it.
+Meanwhile, Graph RAG — the key to giving AI accurate, context-aware memory — remains locked behind technical walls. Building one requires database engineers and query languages. Working with one day-to-day is impossible for non-technical teams.
 
 ---
 
@@ -30,8 +30,8 @@ In the past, building a connected database (a knowledge graph) to solve this was
 
 Nords solves this by bringing three modern AI trends together on a single visual canvas:
 
-### 1. Visual GraphRAG (Retrieval-Augmented Generation)
-Instead of giving an AI a long document to read, Nords connects your data points in a graph. This is called GraphRAG. It helps the AI understand the relationships between your ideas, which makes its answers accurate and prevents it from making mistakes. You build this graph visually just by drawing lines.
+### 1. Visual Graph RAG (Retrieval-Augmented Generation)
+Instead of giving an AI a long document to read, Nords connects your data points in a graph. This is Graph RAG made simple. It helps the AI understand the relationships between your ideas, which makes its answers accurate and prevents it from making mistakes. You build this complex graph visually just by drawing lines.
 
 ### 2. Stateful AI Agents
 Nords does not treat AI like a simple chatbot. When an AI connects to your canvas, it enters a live **session**. It has a position on the map, a role, and a clear view of its surroundings (its **Horizon**). The AI can navigate from card to card, fill in missing details, and work toward goals.
