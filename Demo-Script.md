@@ -12,10 +12,17 @@
 
 ## THE HOOK (0:00 – 0:15)
 
-Every single day in every company using AI - someone is pasting data into an AI and the AI says "Based on the information provided..." Because it has no idea what's connected to what, what matters, and what it needs. It's only as ever good person using it. There is no map for expertise.
+Every single day, in every company, someone pastes a wall of text into an AI. 
+
+And every single day, the AI replies: *"Based on the information provided..."*
+
+Because that’s all it has. It doesn't know what's connected. It doesn't know what's blocked. It doesn't know what actually matters. 
+
+Right now, AI is only as smart as the prompt you write. There is no map for your team's expertise. 
 
 ...
-And that's why we built one.
+
+So we built one.
 
 `[NORDS LOGO — "Map Knowledge. Wire Meaning. Deliver Expertise."]`
 
@@ -25,19 +32,21 @@ And that's why we built one.
 
 `[Quick montage: screenshots of Jira, Miro, Confluence, a spreadsheet, a Slack thread. Or just describe it.]`
 
-Here's the problem.
+Here's why this is broken.
 
-A project lives in six different tools. Tasks in one. Diagrams in another. Specs in a wiki. Risks in a spreadsheet. People in an org chart. Decisions in a Slack thread.
+Your project is scattered across six different tools. Tasks in one. Architecture in another. Specs in a wiki. Risks in a spreadsheet. Decisions buried in a Slack thread.
 
 None of them talk to each other. And none of them speak *graph*.
 
-So when you bring in AI... you have to brief it. Every time. Copy, paste, explain, hope it gets it.
+So when you want AI to help... you have to brief it. Every single time. Copy, paste, explain the context, and pray it understands. 
 
 That's not collaboration. That's data entry.
 
 ...
 
-What if your AI could just... walk through the project? See what's connected. See what's blocked. See what matters — and to whom? All in ways that reflect how you, not a general AI, think how things should be done.
+But what if your AI didn't need a briefing? 
+
+What if it could just... walk through your project? See the dependencies. See the blockers. Understand what matters—and to whom. Not as a generic assistant, but as an expert that thinks exactly the way your team works.
 
 That's what we built.
 
@@ -61,9 +70,11 @@ The difference is... everything you draw here is structured. Machine-readable. A
 
 ## WHY NORDS (0:50 – 1:05)
 
-Graphs are the most powerful data structure in computer science. Google runs on one. Social networks run on one. Your brain runs on one.
+Here's the secret everyone in tech knows: Graph databases and AI were practically made for each other. Graphs give AI the exact context it needs to solve these exact problems.
 
-But graph tools... are ugly. They're technical. They're for database engineers, not for product teams.
+But graph tools... are ugly. They're technical. They're built for database engineers, not for product teams. 
+
+There needed to be an easy way for normal people to build a graph, manage it, and actually collaborate with AI inside it.
 
 ...
 
