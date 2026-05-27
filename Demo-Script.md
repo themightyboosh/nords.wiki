@@ -16,13 +16,13 @@ Every single day, in every company, someone pastes a wall of text into an AI.
 
 And every single day, the AI replies: *"Based on the information provided..."*
 
-So companies try to fix it. They dump all their files into a vector database and build a RAG system.
+So companies try to fix it. They dump all their files into a database and build a RAG system.
 
 But standard RAG is dumb. It just does semantic keyword matching. It might pull a paragraph from a two-year-old spec document because the words match, but it has absolutely no idea if that spec was rejected, if it's currently blocked by engineering, or if it contradicts a decision made yesterday.
 
-It has data, but it has no context. It doesn't know what's connected. It doesn't know what actually matters. 
+Data is not context AND EVEN then It really doesn't know what actually matters.
 
-Right now, your AI is either flying blind on a single prompt, or it's reading from a pile of disjointed text. There is no map for your team's expertise. 
+Right now, your AI is either flying blind, or it's reading from a pile of disjointed text. There is no map for your team's expertise. 
 
 ...
 
@@ -38,7 +38,7 @@ So we built one.
 
 Here's why this is broken.
 
-Your project is scattered across six different tools. Tasks in one. Architecture in another. Specs in a wiki. Risks in a spreadsheet. Decisions buried in a Slack thread.
+You have a project scattered across six different tools. Tasks in one. Architecture in another. Specs in a wiki. Risks in a spreadsheet. Decisions buried in a Slack thread.
 
 None of them talk to each other. And none of them speak *graph*.
 
@@ -50,7 +50,7 @@ That's not collaboration. That's data entry.
 
 But what if your AI didn't need a briefing? 
 
-What if it could just... walk through your project? See the dependencies. See the blockers. Understand what matters—and to whom. Not as a generic assistant, but as an expert that thinks exactly the way your team works.
+What if it could just... walk through your project? See the dependencies. See the blockers. Understand what matters—and to whom. Not as a generic assistant, but as an expert that thinks exactly the way your team works and inhabits your best practices.
 
 That's what we built.
 
