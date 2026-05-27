@@ -12,17 +12,10 @@
 
 ## THE HOOK (0:00 – 0:15)
 
-You know what happens every single day in every company using AI?
-
-Someone copies their Kanban board... pastes it into ChatGPT... and says, "Help me prioritize this."
-
-And the AI says... "Based on the information provided..."
-
-Because it has no idea what's connected to what. What's blocked. What matters. It has no map.
+Every single day in every company using AI - someone is pasting data into an AI and the AI says "Based on the information provided..." Because it has no idea what's connected to what, what matters, and what it needs. It's only as ever good person using it. There is no map for expertise.
 
 ...
-
-So we built one.
+And that's why we built one.
 
 `[NORDS LOGO — "Map Knowledge. Wire Meaning. Deliver Expertise."]`
 
@@ -34,7 +27,7 @@ So we built one.
 
 Here's the problem.
 
-Your project lives in six different tools. Tasks in one. Diagrams in another. Specs in a wiki. Risks in a spreadsheet. People in an org chart. Decisions in a Slack thread.
+A project lives in six different tools. Tasks in one. Diagrams in another. Specs in a wiki. Risks in a spreadsheet. People in an org chart. Decisions in a Slack thread.
 
 None of them talk to each other. And none of them speak *graph*.
 
@@ -44,7 +37,7 @@ That's not collaboration. That's data entry.
 
 ...
 
-What if your AI could just... walk through the project? See what's connected. See what's blocked. See what matters — and to whom?
+What if your AI could just... walk through the project? See what's connected. See what's blocked. See what matters — and to whom? All in ways that reflect how you, not a general AI, think how things should be done.
 
 That's what we built.
 
