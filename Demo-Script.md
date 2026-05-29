@@ -1,15 +1,5 @@
 # Nords — Talk Track Script
 
-> **Read this out loud. Every line is exactly what you say.**
->
-> `[BRACKETS]` = what you do on screen. Don't read these.
->
-> `...` = pause. Let it breathe.
->
-> **Total runtime: ~4 minutes**
-
----
-
 Here is how your business actually runs today: your collective knowledge, decisions, and workflows are scattered across isolated silos. The data is there, but the connective tissue is missing.
 
 Companies try to fix this by dumping all their files into a database and building a standard RAG system. But here's the reality: standard RAG is flat. It’s just a fancy keyword search.
@@ -59,7 +49,6 @@ Nodes... plus cards. That's the name. That's the product.
 [Brief flash of the name treatment: N-O-R-D-S]
 
 Let me show you what it can do.
----
 
 ## THE CANVAS (1:05 – 1:30)
 
