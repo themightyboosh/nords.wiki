@@ -33,28 +33,21 @@ So... we built it a map.
 ---
 
 ## THE PROBLEM (0:15 – 0:35)
+THE PROBLEM & THE SOLUTION (0:30 – 0:50)
 
-`[Quick montage: screenshots of Jira, Miro, Confluence, a spreadsheet, a Slack thread. Or just describe it.]`
+ 
 
-Here's why this is broken.
+Here is how your business actually runs today: scattered across isolated silos. The data is there, but the connective tissue is missing.
 
-You have a project scattered across six different tools. Tasks in one. Architecture in another. Specs in a wiki. Risks in a spreadsheet. Decisions buried in a Slack thread.
+When you want AI to help, you have to brief it. Copy, paste, explain the context, and pray it understands. That's not collaboration. That's data entry.
 
-None of them talk to each other. And none of them speak *graph*.
+So, you build a map. But mapping the data is only half the battle. You wouldn't ask a creative director to evaluate a supply chain audit—they look at the same map but prioritize completely different things. So why settle for a generic, one-size-fits-all AI?
 
-So when you want AI to help... you have to brief it. Every single time. Copy, paste, explain the context, and pray it understands. 
+(Slight pause)
 
-That's not collaboration. That's data entry.
+What if your AI didn't just connect the dots, but evaluated them through the exact right lens? Traversing your complex workflows not as a generic chatbot, but as a specialized expert wielding the specific mental models your business relies on.
 
-...
-
-But what if your AI didn't need a briefing? 
-
-What if it could just... walk through your project? See the dependencies. See the blockers. Understand what matters—and to whom. Not as a generic assistant, but as an expert that thinks exactly the way your team works and inhabits your best practices.
-
-That's what we built.
-
----
+That's Nords.
 
 ## THE SOLUTION (0:35 – 0:50)
 
