@@ -22,6 +22,8 @@ Because it lacks that context, you're stuck briefing the AI every single time. C
 
 Faced with that problem, smart companies try to build a map using graph databases. But those can be incredibly daunting to use and wire up to an AI. And even if you succeed... that's only half the battle.
 
+Because a map is useless if your AI doesn't know how to navigate it. You need to give the AI expertise. A point of view.
+
 Standard AI has no perspective. It gives your Chief Revenue Officer the exact same generic summary it gives a junior copywriter. You wouldn't ask a creative director to evaluate a supply chain audit—they look at the exact same map but prioritize completely different things. So why settle for a generic, one-size-fits-all AI?
 
 (Slight pause)
@@ -30,13 +32,11 @@ What if your AI didn't just connect the dots, but evaluated them through the exa
 
 That's Nords.
 
-`[NORDS LOGO — "Map Knowledge. Wire Meaning. Deliver Expertise."]`
+[NORDS LOGO — "Map Knowledge. Wire Meaning. Deliver Expertise."]
 
----
- 
-## THE SOLUTION (0:35 – 0:50)
+[Visual: Open Nords. Show a project canvas at a high level — don't zoom in yet. Just clean cards and lines.]
 
-`[Open Nords. Show a project canvas at a high level — don't zoom in yet.]`
+To give AI that kind of expertise, you have to give it the right environment.
 
 Here is the secret everyone in tech knows: AI and graph databases were practically made for each other. Graphs give AI the exact relationship context it desperately needs to solve complex problems.
 
@@ -59,7 +59,6 @@ Nodes... plus cards. That's the name. That's the product.
 [Brief flash of the name treatment: N-O-R-D-S]
 
 Let me show you what it can do.
-
 ---
 
 ## THE CANVAS (1:05 – 1:30)
