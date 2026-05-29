@@ -10,23 +10,23 @@
 
 ---
 
-## THE HOOK (0:00 – 0:20)
+Every single day, someone in your company pastes a massive wall of text into an AI.
 
-Every single day, in every company, someone pastes a wall of text into an AI. 
+And every single day, they get the exact same generic response: "Based on the information provided..."
 
-And every single day, the AI replies: *"Based on the information provided..."*
+Companies try to fix this by dumping all their files into a database and building a standard RAG system. But here's the reality: standard RAG is flat. It’s just a fancy keyword search.
 
-So companies try to fix it. They dump all their files into a database and build a RAG system.
+It can find a client transcript. It can find a product roadmap. But it has absolutely no idea how they connect. It doesn't understand that a feature delayed by engineering is the exact reason your AI sales agent is losing a key deal, or why your financial forecast is suddenly at risk. Standard RAG sees the dots, but it cannot connect them.
 
-But standard RAG is dumb. It just does semantic keyword matching. It might pull a paragraph from a two-year-old spec document because the words match, but it has absolutely no idea if that spec was rejected, if it's currently blocked by engineering, or if it contradicts a decision made yesterday.
+And worse? It has no perspective. It gives your Chief Revenue Officer the exact same generic summary it gives a junior copywriter.
 
-Data is not context AND EVEN then It really doesn't know what actually matters.
+Data is not context. To get truly expert results, your AI needs to understand the complex, living web of relationships inside your business—and it needs the right lens to interpret them.
 
-Right now, your AI is either flying blind, or it's reading from a pile of disjointed text. There is no map for your team's expertise. 
+Right now, your AI is flying blind in a sea of disconnected files.
 
-...
+(Pause)
 
-So we built one.
+So... we built it a map.
 
 `[NORDS LOGO — "Map Knowledge. Wire Meaning. Deliver Expertise."]`
 
