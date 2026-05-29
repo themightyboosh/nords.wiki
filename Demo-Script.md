@@ -10,38 +10,19 @@
 
 ---
 
-Every single day, someone in your company pastes a massive wall of text into an AI.
-
-And every single day, they get the exact same generic response: "Based on the information provided..."
+Here is how your business actually runs today: your collective knowledge, decisions, and workflows are scattered across isolated silos. The data is there, but the connective tissue is missing.
 
 Companies try to fix this by dumping all their files into a database and building a standard RAG system. But here's the reality: standard RAG is flat. It’s just a fancy keyword search.
 
-It can find a client transcript. It can find a product roadmap. But it has absolutely no idea how they connect. It doesn't understand that a feature delayed by engineering is the exact reason your AI sales agent is losing a key deal, or why your financial forecast is suddenly at risk. Standard RAG sees the dots, but it cannot connect them.
+It can find a product roadmap. It can find a client transcript. But it has absolutely no idea how they connect. It doesn't understand that a feature delayed by engineering is the exact reason your sales agent just lost a key deal, or why your financial forecast is suddenly at risk. Standard RAG sees the dots, but it cannot connect them.
 
-And worse? It has no perspective. It gives your Chief Revenue Officer the exact same generic summary it gives a junior copywriter.
-
-Data is not context. To get truly expert results, your AI needs to understand the complex, living web of relationships inside your business—and it needs the right lens to interpret them.
-
-Right now, your AI is flying blind in a sea of disconnected files.
+Because it lacks that context, you're stuck briefing the AI every single time. Copy, paste, explain the dependencies, and pray it understands. That's not collaboration. That's data entry.
 
 (Pause)
 
-So... we built it a map.
+Faced with that problem, smart companies try to build a map using graph databases. But those can be incredibly daunting to use and wire up to an AI. And even if you succeed... that's only half the battle.
 
-`[NORDS LOGO — "Map Knowledge. Wire Meaning. Deliver Expertise."]`
-
----
-
-## THE PROBLEM (0:15 – 0:35)
-THE PROBLEM & THE SOLUTION (0:30 – 0:50)
-
- 
-
-Here is how your business actually runs today: scattered across isolated silos. The data is there, but the connective tissue is missing.
-
-When you want AI to help, you have to brief it. Copy, paste, explain the context, and pray it understands. That's not collaboration. That's data entry.
-
-So, you build a map. But mapping the data is only half the battle. You wouldn't ask a creative director to evaluate a supply chain audit—they look at the same map but prioritize completely different things. So why settle for a generic, one-size-fits-all AI?
+Standard AI has no perspective. It gives your Chief Revenue Officer the exact same generic summary it gives a junior copywriter. You wouldn't ask a creative director to evaluate a supply chain audit—they look at the exact same map but prioritize completely different things. So why settle for a generic, one-size-fits-all AI?
 
 (Slight pause)
 
@@ -49,41 +30,35 @@ What if your AI didn't just connect the dots, but evaluated them through the exa
 
 That's Nords.
 
+`[NORDS LOGO — "Map Knowledge. Wire Meaning. Deliver Expertise."]`
+
+---
+ 
 ## THE SOLUTION (0:35 – 0:50)
 
 `[Open Nords. Show a project canvas at a high level — don't zoom in yet.]`
 
-Nords is a visual knowledge graph.
+Here is the secret everyone in tech knows: AI and graph databases were practically made for each other. Graphs give AI the exact relationship context it desperately needs to solve complex problems.
 
-That sounds complicated. It's not.
+But there's a catch. Graph tools are built for database engineers. They are technical, they are dense, and frankly... they're ugly. They aren't built for normal teams.
 
-You know what a card is. You know what a line between two cards means. That's it. That's the whole thing.
+We needed an easy way for everyday people to build a graph, shape it, and actually collaborate with AI inside it.
 
-Cards... with typed properties. Lines... with typed meaning and a real, measurable value. On an infinite canvas where position isn't decoration — it's data.
+So we asked: what if a knowledge graph just felt like a whiteboard?
 
-The difference is... everything you draw here is structured. Machine-readable. AI-navigable. From the moment you drag it onto the canvas.
+You already know how this works. You know what a card is. You know what a line connecting two cards means. That’s it. That's the entire interface.
 
----
+But underneath? Everything you draw here is structured. Machine-readable. AI-navigable. Cards with typed properties. Lines with measurable meaning. On an infinite canvas where position isn't just decoration—it's data.
 
-## WHY NORDS (0:50 – 1:05)
+It’s the power of an enterprise graph database, wrapped in a UI you actually want to open on a Monday morning.
 
-Here's the secret everyone in tech knows: Graph databases and AI were practically made for each other. Graphs give AI the exact context it needs to solve these exact problems.
+(Slight pause)
 
-But graph tools... are ugly. They're technical. They're built for database engineers, not for product teams. 
+Nodes... plus cards. That's the name. That's the product.
 
-There needed to be an easy way for normal people to build a graph, manage it, and actually collaborate with AI inside it.
+[Brief flash of the name treatment: N-O-R-D-S]
 
-...
-
-So we asked — what if a graph felt like a whiteboard?
-
-What if the nodes were cards you could drag? What if the edges had real meaning you could see? What if the whole thing looked like something you'd actually *want* to open on a Monday morning?
-
-Nodes plus cards. That's the name. That's the product.
-
-`[Brief flash of the name treatment: N-O-R-D-S]`
-
-Let me show you what it does.
+Let me show you what it can do.
 
 ---
 
