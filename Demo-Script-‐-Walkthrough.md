@@ -1,217 +1,172 @@
+# Demo Script — Walkthrough
 
-
-## THE CANVAS (1:05 – 1:30)
-
-`[Open Pulse Sense project. Full canvas visible. ~60 cards.]`
-
-This is Nords. You're looking at a medical device team building a continuous glucose monitor.
-
-Every card you see is a typed data object — requirements, risks, test cases, team members. Every line between them is a typed relationship... with a real value.
-
-`[Zoom in slowly to a Risk card. Show the property sheet.]`
-
-This risk — "battery thermal runaway" — has a severity of 4, a probability of 1, and a mitigation strategy. It's connected to a requirement... through a relationship called "Mitigates."
-
-Now watch this.
-
-`[Drag the Risk card closer to the Requirement.]`
-
-I just dragged it closer. And the distance value changed. From 0.6... to 0.3. The stage label updated from "Controls"... to "Monitoring."
-
-I changed the data... by dragging a card.
-
-That's the idea. Distance... is data. And the AI reads these exact same values.
+> **Project:** Pulse Sense CGM — Design Control  
+> **Duration:** 3 min (live) · 5 min (recorded with pauses)  
+> **Seed command:** `npx tsx --env-file=.env src/seed-demo.ts user@example.com`
 
 ---
 
-## BOARD VIEW (1:30 – 1:55)
+## PRE-FLIGHT
 
-`[Click Board View.]`
+- Fresh seed. Browser at `/projects`. Full-screen, dark mode.
+- Have a second browser tab ready (incognito) for the Share link at the end.
 
-Now — same project. Board view.
+---
 
-`[Show Design Control Phase columns.]`
+## ACT 1 — THE GRAPH ⏱ 0:00 – 0:40
 
-These columns? They're the FDA design control waterfall. User Need... Design Input... Verification... Validation... Transfer to Production. Generated from one relationship type. No setup.
+`[Click into Pulse Sense CGM. Full canvas renders. ~64 cards visible.]`
 
-`[Drag a Test Case card from "Protocol Ready" to "Tested".]`
+> This is Nords. You're looking at a medical device team building a continuous glucose monitor — heading toward FDA clearance.
+>
+> Every card is a typed data object — requirements, risks, test cases, team members, architecture decisions. Every line between them is a typed relationship with a real value.
 
-Drag a card to advance it. The value updates everywhere — the canvas, the AI session, the goals. Everywhere.
+`[Zoom in slowly to the "Battery thermal runaway" Risk card. Click it — property sheet opens.]`
 
-But here's the thing.
+> This risk — "battery thermal runaway" — has a severity of 4, a probability of 1, and it mitigates through the Wireless Transmitter subsystem. The mitigation type is Elimination. Residual risk? Acceptable.
+
+`[Drag the Risk card closer to the Subsystem it mitigates.]`
+
+> I just dragged it closer. The distance value changed — from 0.6 to 0.3. The stage label updated from "Controls" to "Eliminates."
+>
+> I changed the data... by dragging a card.
+>
+> That's the core idea. **Distance is data.** And the AI reads these exact values.
+
+---
+
+## ACT 2 — THE BOARD ⏱ 0:40 – 1:10
+
+`[Click the Board icon in the dock (grid icon). Board view renders.]`
+
+> Same project. Board view.
+
+`[Default dimension: "Design Control Phase" — show the FDA waterfall columns.]`
+
+> These columns? They're the FDA design control waterfall — User Need → Design Input → Design Output → Verification → Validation → Transfer to Production. Generated from one relationship type. No configuration. No setup.
 
 `[Click the dimension dropdown. Switch to "Blocks".]`
 
-Switch the dimension... and the same cards rearrange by what's BLOCKING what.
+> Switch the dimension... and the same cards rearrange by what's **blocking** what. NC-001 — sensor drift — is blocking the 14-day wear test. NC-005 — applicator spring — is blocking insertion force consistency. Both are critical path.
 
 `[Switch to "Assigned To".]`
 
-Switch again — now you see capacity. Marcus has seven items. He's overloaded. You can see that... in one click.
-
-Every relationship type you create... is already a board. You never configure anything.
-
----
-
-## PERSONA LENS (1:55 – 2:20)
-
-`[Click Persona Lens.]`
-
-Five people work on this device. They need to see five different things.
-
-`[Click Dr. Priya Sharma — Regulatory.]`
-
-This is Dr. Sharma. VP of Regulatory Affairs. Watch what happens.
-
-`[Heatmap renders. Risks and regulatory items snap to center.]`
-
-Risks... submission blockers... traceability gaps — they snap to the center. Architecture decisions, team assignments — they fade.
-
-She sees what she needs to see. Without a filter. Without a dashboard. The graph reshapes around her priorities.
-
-`[Click Marcus Cole — Engineering.]`
-
-Now Marcus. Lead Systems Engineer.
-
-`[Graph reshapes. Subsystems and architecture pull to center.]`
-
-Completely different map. Same sixty-four cards. He sees architecture, interfaces, failure surfaces.
-
-`[Quick click Sarah Kim — Clinical.]`
-
-Sarah — Clinical Affairs.
-
-`[Clinical protocols and patient-facing items center.]`
-
-Clinical endpoints. Patient data. Study protocols.
-
-Same project. Three people. Three completely different maps.
-
-And when AI adopts one of these personas... it doesn't just see differently. It *thinks* differently. It *talks* differently.
+> Switch again — now you see capacity. Marcus Cole has **seven items**. He's overloaded. You can see that in one click.
+>
+> Every relationship type you create is already a board. You never configure anything.
 
 ---
 
-## GOALS (2:20 – 2:40)
+## ACT 3 — PERSONAS ⏱ 1:10 – 1:40
 
-`[Click Goals view. Show the DAG.]`
+`[Click the Persona lens in the dock (users icon). Default persona: Dr. Priya Sharma loads.]`
 
-Now — goals.
+> Five people work on this device. They need to see five different things.
 
-These aren't status labels you toggle in a meeting. They're bound to actual data in the graph.
+`[Heatmap activates. Regulatory items and risks snap to center. Architecture fades.]`
 
-`[Point to the DAG — 6 goals, prerequisite edges visible.]`
+> This is Dr. Priya Sharma — VP Regulatory Affairs, former FDA reviewer. Risks, submission blockers, traceability gaps — they snap to the center. Architecture decisions, team assignments — they fade.
+>
+> She sees what she needs to see. Without a filter. Without a dashboard. The graph **reshapes** around her priorities.
 
-This is the path to FDA submission. Six goals. A dependency chain. You can't submit until verification is complete. You can't verify until requirements are locked AND risk analysis is done.
+`[Click Marcus Cole in the persona switcher.]`
 
-`[Click "Risk Analysis Complete" — show 75% complete.]`
+> Now Marcus. Lead Systems Engineer.
 
-Risk Analysis is at seventy-five percent. Two risk items are missing mitigation strategies. The goal knows this... because it's reading the properties.
+`[Graph reshapes. Subsystems, ADRs, and test cases pull to center.]`
 
-`[Click "Verification Complete" — show BLOCKED.]`
+> Completely different map. Same sixty-four cards. He sees architecture, interfaces, failure surfaces.
 
-Verification is blocked. Not because someone marked it blocked. Because its prerequisite... isn't finished yet.
+`[Quick-click Sarah Kim.]`
 
-The data IS the status. No ceremonies. No judgment calls. Computed.
-
----
-
-## THE AI SESSION (2:40 – 3:25)
-
-`[Open Preview Chat. Dr. Sharma persona. Guided mode.]`
-
-OK. Here's where it all comes together.
-
-When AI connects to this project, it doesn't get a text dump. It gets a session. A position in the graph. A persona. And a live view of what's around it — what's incomplete, what's blocked, what goals it can advance.
-
-We call that the Horizon.
-
-`[Click New Session. AI greeting appears with full context awareness.]`
-
-Look at that first message. It already knows. 510(k) requires four upstream goals. Risk Analysis is at seventy-five percent. Two items need mitigation. It's not guessing. It read the graph.
-
-`[Type: "What's blocking verification?"]`
-
-I'll ask it — what's blocking verification?
-
-`[AI responds, traverses the graph, identifies the specific gap.]`
-
-It traversed the dependency chain. Found the specific requirement missing traceability. Told me exactly what to fix.
-
-Now watch it work.
-
-`[AI navigates to Risk #5 — adhesive contact dermatitis. Asks about mitigation.]`
-
-It found a risk with no mitigation strategy. Severity 3, probability 4. And it's asking me the right question.
-
-`[Type a mitigation answer. AI fills the property. Goal progress updates.]`
-
-I answered. It saved the data. And the goal... just moved from seventy-five to eighty-seven percent.
-
-`[Toggle Dev Mode ON. Show tool call timeline.]`
-
-And if you want to see under the hood... Dev Mode. Every tool call. Every argument. The full system prompt with persona weights and goal bindings.
-
-`[Flash the system prompt tab. Flash the tool call sequence.]`
-
-No black box. You see exactly what the AI sees, why it said what it said, and every step it took to get there.
-
-`[Switch back to Canvas. Show the Risk card has animated to a new position.]`
-
-And look — back on the canvas... the card moved. The AI updated a value, and the physics engine animated the graph.
-
-The AI didn't summarize my project. It worked... in it.
+> Sarah — Clinical Affairs. Clinical protocols, enrollment targets, IRB status. Same project, three people, **three completely different maps.**
+>
+> And when AI adopts one of these personas... it doesn't just see differently. It **thinks** differently. It talks differently. It has guardrails, mental models, and a voice.
 
 ---
 
-## THREE MODES (3:25 – 3:40)
+## ACT 4 — THE GOAL DAG ⏱ 1:40 – 2:10
 
-`[Show Project Settings → Mode selector.]`
+`[Click the Goals lens in the dock (target icon). GoalCanvas renders — 12 goals in a DAG.]`
 
-One more thing.
+> Now — goals. These aren't status labels you toggle in a meeting. They're a **dependency graph** bound to actual data.
 
-Three project modes. One dial for how structured you want the AI to be.
+`[Point to the DAG structure — 4 roots on the left, flowing right through gate nodes to FDA Submission.]`
 
-`[Flash each mode card.]`
+> Four roots — Requirements Locked, Risk Analysis Complete, Biocompatibility Cleared, Architecture Decided. They feed through **gate nodes** — these circles are AND gates and OR gates. You can't verify until requirements are locked AND risk analysis is done. But 510(k) readiness? That's an OR gate — verification OR clinical approval unblocks it.
 
-Explore — open canvas, no tracking. Think of it as research mode.
+`[Click "Risk Analysis Complete" — GoalDetailDrawer opens.]`
 
-Collect — structured data capture with completion tracking. Interview mode.
+> Risk Analysis — click it. The drawer shows what this goal collects: risk tolerance, highest-risk subsystem. These are **variables** — questions the AI will ask during a session. The answers flow into the achieved prompt when the goal fires.
 
-Guided — full goal orchestration with prerequisites, gates, and sessions that end when the mission is complete. This is what you just saw.
+`[Point to the cascading dropdowns: Type → Nord, Group → Variable.]`
 
-Start exploring. Start collecting. Start shipping.
+> Adding a relevant nord? Pick the type first — it filters the nord list. Adding a variable binding? Pick the collection group — it filters the variables. Everything cascades.
 
----
+`[Point to the DAG edge from Risk Analysis → Verification Complete.]`
 
-## THE CLOSE (3:40 – 3:50)
-
-`[Pull back to full canvas. Slow zoom out.]`
-
-Your AI has been guessing long enough.
-
-Give it a map.
-
-`[Canvas blurs. Logo and byline fade in.]`
-
-Nords. Map Knowledge. Wire Meaning. Deliver Expertise.
-
-`[Beat.]`
-
-Free to start. nords.dev.
-
-`[Black.]`
+> And these edges? You can draw them right here. Drag from one goal to another — prerequisite created. The system enforces the chain.
 
 ---
 
-## DELIVERY NOTES
+## ACT 5 — COLLECTIONS ⏱ 2:10 – 2:30
 
-**Pacing:** This is NOT a feature tour. It's a story with a reveal. The hook sets up a problem everyone recognizes. The canvas is the "wait, what?" moment. Board and Persona are "oh, that's smart." Goals build tension. The AI session is the climax — the payoff of everything before it. Three Modes is the denouement. The close is the mic drop.
+`[Open the Collections panel from the header (Variable icon under Behavior group).]`
 
-**Tone:** Confident but not aggressive. You're showing someone something you genuinely love. Steve Jobs energy is not hype — it's *conviction*. You believe this is better. You're proving it.
+> Collections are the questions the AI is trained to ask. Fifteen variables across five groups — Regulatory & Strategy, Risk & Safety, Clinical, Engineering, Business.
 
-**Pauses:** The script has natural breath points marked with `...`. USE THEM. The most powerful moments are the ones where you let the demo speak. Drag the card. Let the number change. Say nothing for a beat. Then explain what just happened.
+`[Expand "Regulatory & Strategy" group. Show the variables: regulatory_pathway, target_population, predicate_device, submission_quarter.]`
 
-**Speed:** Scenes 1-4 move quickly — you're building momentum. Scene 5 (AI session) slows down. This is where you let the viewer absorb. Don't rush the goal event. Don't rush Dev Mode. Let the viewer see the data change.
+> "What's your regulatory pathway?" "Who's your target population?" "What's the predicate device?" These aren't form fields. They're **conversation goals** — the AI weaves them into natural dialogue as it navigates the graph.
 
-**Voice:** Conversational. Like you're showing a friend. Not presenting to a boardroom. Drop the "As you can see..." and "What I'd like to show you..." fillers. Just talk.
+`[Point out the snake_case naming.]`
 
-**Music:** Low ambient electronic underneath. Builds slightly during the persona switches. Swells during the AI session reveal. Drops to silence for the close.
+> And they're all snake_case — enforced. Type "Regulatory Pathway" and it auto-converts to `regulatory_pathway`. Consistency for the interpolation engine.
+
+> When a goal fires, its achieved prompt uses `{{regulatory_pathway}}` — and the system resolves it to whatever the user said. The AI congratulates the team with **their own words** woven in.
+
+---
+
+## ACT 6 — SHARE & CHAT ⏱ 2:30 – 3:00
+
+`[Open the Share panel from the header (under Publish group). Click "Create Share Link".]`
+
+> Now ship it. One click — share link generated.
+
+`[Copy the link. Open in a second browser tab (incognito). The ShareChat page loads.]`
+
+> This is what your stakeholder sees. Clean chat interface. No admin UI. No canvas. Just a conversation with an AI that knows the entire graph.
+
+`[Type: "I'm Priya. Walk me through where we stand on 510(k) readiness."]`
+
+> Watch — the AI adopts Dr. Sharma's persona. It navigates the graph, references specific requirements, risks, test results. It asks about regulatory pathway, predicate device, submission quarter — the collection variables.
+
+`[Let the AI respond. Point to the variable being collected.]`
+
+> Every answer the user gives is saved as a variable. When enough variables are collected and the right nords have been visited — the goal fires. The AI delivers the achieved prompt with `{{predicate_device}}` resolved to "Dexcom G7."
+
+`[Click the reset button in the chat to start fresh.]`
+
+> Reset. Start over. Different persona, different path through the same graph. Same sixty-four cards. Infinite conversations.
+
+---
+
+## CLOSING
+
+> That's Nords. A typed graph where distance is data. A board that configures itself. Personas that reshape the map. Goals that fire when the data says so. And a share link that puts an AI-guided conversation in anyone's hands.
+>
+> **The graph is the product.**
+
+---
+
+## EMERGENCY FALLBACK BEATS
+
+If something breaks mid-demo, pivot to these standalone moments:
+
+| Beat | Action | Line |
+|------|--------|------|
+| **Data drag** | Drag any card. Distance changes. | "Distance is data." |
+| **Board flip** | Switch dimension dropdown | "Every relationship is already a board." |
+| **Persona swap** | Click any persona | "Same project, different map." |
+| **Goal DAG** | Show the goal canvas | "A dependency graph, not a status label." |
+| **Share link** | Open any share URL | "Ship a conversation in one click." |
