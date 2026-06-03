@@ -1,4 +1,5 @@
 THE HOOK & THE PROBLEM (0:00 – 0:20)
+
 The secret to unlocking AI isn't just feeding it more files. It’s giving it expertise.
 
 Today, your business knowledge is scattered. Companies try fixing this with standard RAG, but RAG is flat. It sees a delayed engineering roadmap and a lost sales transcript, but misses the dependency. It sees the dots, but cannot connect them.
