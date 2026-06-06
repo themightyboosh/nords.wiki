@@ -86,7 +86,7 @@
 
 `[Click "Risk Analysis Complete" — GoalDetailDrawer opens.]`
 
-> Click a goal and you see what the AI needs to get done — questions to ask, data to collect, cards to visit. But the user doesn't see any of this. They just have a conversation. The AI figures out when to ask what.
+> Click a goal and you see what the AI needs to get done — questions to ask, data to collect, cards to visit. But here's what matters: **the user never sees this.** They just have a conversation. The AI has a destination, but the user picks the road. It's direction without feeling like you're on rails — no "step 1 of 12," no forced order. The AI weaves its questions into wherever the conversation naturally goes.
 
 ---
 
@@ -118,9 +118,11 @@
 
 `[Type: "I'm the VP of Regulatory. Walk me through our 510(k) readiness."]`
 
-> Watch. The AI picks up the right persona. It talks about specific test results, specific risks — not generic advice. It asks smart follow-up questions, but **only when they fit naturally.** 
+> Watch. The AI picks up the right persona. It talks about specific test results, specific risks — not generic advice. It asks smart follow-up questions, but **only when they fit naturally.**
 
-> Nobody's filling out a form. The AI is collecting everything it needs through a conversation that **feels like talking to an expert.** That's the difference.
+> Remember that goal DAG? It's working right now. The AI just collected a variable. A goal just fired. But the user didn't feel a single rail. They think they're having a conversation. They are — the AI just happens to know where it's going.
+
+> **The AI has a destination, but the user picks the road.** That's the difference.
 
 ---
 
