@@ -1,7 +1,7 @@
 # Demo Script — Walkthrough
 
-> **Project:** Pulse Sense CGM — Design Control  
-> **Duration:** 3 min (live) · 5 min (recorded with pauses)  
+> **Project:** Pulse Sense CGM — Design Control
+> **Duration:** 3 min (live) · 5 min (recorded with pauses)
 > **Seed command:** `npx tsx --env-file=.env src/seed-demo.ts user@example.com`
 
 ---
@@ -9,162 +9,138 @@
 ## PRE-FLIGHT
 
 - Fresh seed. Browser at `/projects`. Full-screen, dark mode.
-- Have a second browser tab ready (incognito) for the Share link at the end.
+- Have a second browser tab ready (incognito) for the Share link.
+- Verify the **Tests** tab shows 5 pre-seeded scenarios (happy path, tangential, reluctant, adversarial, rushed).
 
 ---
 
-## ACT 1 — THE GRAPH ⏱ 0:00 – 0:45
+## ACT 1 — THE GRAPH ⏱ 0:00 – 0:30
 
 `[Click into Pulse Sense CGM. Full canvas renders. ~64 cards visible.]`
 
-> Nords is a platform for building AI experiences around **deep domain knowledge** — the kind of stuff that's too specialized for a generic chatbot and too complex for a form.
+> Nords is a platform for building AI experiences around **deep domain knowledge** — too specialized for a generic chatbot, too complex for a form.
 >
-> You're looking at one right now. This is a medical device team building a continuous glucose monitor — heading toward FDA 510(k) clearance. Every card is a typed data object — requirements, risks, test cases, architecture decisions, clinical protocols. Every line between them is a typed relationship with its own properties.
+> This is a medical device team heading toward FDA 510(k) clearance. Every card is a typed object — requirements, risks, test cases, architecture decisions. Every line is a typed relationship with its own properties.
 
-`[Zoom in slowly to the "Battery thermal runaway" Risk card. Click it — property sheet opens.]`
+`[Zoom to "Battery thermal runaway" Risk card. Click — property sheet opens.]`
 
-> This risk — "battery thermal runaway" — has a severity of 4, a probability of 1. It mitigates through the Wireless Transmitter subsystem. Mitigation type: Elimination. Residual risk: Acceptable.
->
-> This isn't a CRM record. This is **domain-specific knowledge** — ISO 14971 risk analysis — modeled as a graph.
+> Severity 4, probability 1. Mitigates through the Wireless Transmitter subsystem. Elimination strategy. This is **ISO 14971 risk analysis** modeled as a graph.
 
 `[Drag the Risk card closer to the Subsystem it mitigates.]`
 
-> And I just changed the data by dragging a card. The distance went from 0.6 to 0.3. The stage label updated from "Controls" to "Eliminates."
->
-> **Distance is data.** The AI reads these exact values. It knows what's close, what's far, and what that means in context.
+> Distance went from 0.6 to 0.3. Stage label updated. **Distance is data.** The AI reads these exact values.
 
 ---
 
-## ACT 2 — THE BOARD ⏱ 0:45 – 1:15
+## ACT 2 — THE BOARD ⏱ 0:30 – 1:00
 
-`[Click the Board icon in the dock (grid icon). Board view renders.]`
+`[Click the Board icon in the dock.]`
 
 > Same project. Board view.
 
-`[Default dimension: "Design Control Phase" — show the FDA waterfall columns.]`
+`[Default dimension: "Design Control Phase" — FDA waterfall columns visible.]`
 
-> These columns are the FDA design control waterfall — User Need → Design Input → Design Output → Verification → Validation → Transfer. This isn't a Kanban board someone configured. It **emerged from the relationship data**. The graph already knows.
+> User Need → Design Input → Design Output → Verification → Validation → Transfer. This **emerged from the data**. The graph already knows.
 
-`[Click the dimension dropdown. Switch to "Blocks".]`
+`[Switch dimension to "Blocks".]`
 
-> Switch the dimension — same cards rearrange by what's **blocking** what. NC-001 is blocking the 14-day wear test. NC-005 is blocking applicator force consistency. Both critical path.
+> NC-001 is blocking the 14-day wear test. NC-005 is blocking applicator force consistency. Critical path, one click.
 
 `[Switch to "Assigned To".]`
 
-> Switch again — capacity view. Marcus Cole has **seven items**. He's overloaded. One click.
->
-> Every relationship type is already a board dimension. You never configure anything. The domain model **is** the product.
+> Marcus Cole has **seven items**. Every relationship type is already a board dimension. No configuration. The domain model **is** the product.
 
 ---
 
-## ACT 3 — PERSONAS ⏱ 1:15 – 1:50
+## ACT 3 — PERSONAS ⏱ 1:00 – 1:30
 
-`[Click the Persona lens in the dock (users icon). Default persona: Dr. Priya Sharma loads.]`
+`[Click the Persona lens in the dock. Dr. Priya Sharma loads. Heatmap activates.]`
 
-> Here's where it gets interesting. Five people work on this device. A regulatory strategist, a systems engineer, a clinical researcher, a quality manager, a product director. They each need to see — and talk about — completely different things.
+> Five people work on this device. Regulatory strategist, systems engineer, clinical researcher, quality manager, product director. Each sees — and talks about — completely different things.
+>
+> Risks, submission blockers, traceability gaps snap to center. Architecture fades. The graph **reshaped around her expertise.**
 
-`[Heatmap activates. Regulatory items and risks snap to center. Architecture fades.]`
+`[Click Marcus Cole. Graph reshapes.]`
 
-> Dr. Priya Sharma — VP Regulatory Affairs, former FDA reviewer. Risks, submission blockers, traceability gaps snap to center. Architecture decisions fade away. She didn't apply a filter. The graph **reshaped around her expertise.**
-
-`[Click Marcus Cole in the persona switcher.]`
-
-> Marcus Cole. Lead Systems Engineer. 
-
-`[Graph reshapes. Subsystems, ADRs, and test cases pull to center.]`
-
-> Completely different map. Subsystems, interfaces, failure surfaces. Same sixty-four cards.
+> Subsystems, interfaces, failure surfaces. Same sixty-four cards, completely different map.
 
 `[Quick-click Sarah Kim.]`
 
-> Sarah Kim — Clinical Affairs. Protocols, enrollment targets, IRB status.
+> Protocols, enrollment targets, IRB status. Three maps, **no dashboards.** The personas define what matters — weighted by connection type, weighted by goal — and the graph responds.
 >
-> Three people. Three maps. **No one configured a dashboard.** The personas define what matters — weighted by connection type, weighted by goal — and the graph responds.
->
-> And when AI adopts one of these personas, it doesn't just see differently. It **thinks** differently. It has guardrails — "never recommend skipping a design control milestone." Mental models — "every interface is a failure surface." A voice — "precise, citation-heavy, risk-averse."
->
-> The conversation feels like talking to a **domain expert**, not a chatbot on rails.
+> When AI adopts a persona, it doesn't just see differently. It **thinks** differently — guardrails, mental models, a voice. The conversation feels like talking to a **domain expert**, not a chatbot.
 
 ---
 
-## ACT 4 — THE GOAL DAG ⏱ 1:50 – 2:20
+## ACT 4 — THE GOAL DAG ⏱ 1:30 – 1:55
 
-`[Click the Goals lens in the dock (target icon). GoalCanvas renders — 12 goals in a DAG.]`
+`[Click the Goals lens. GoalCanvas renders — 12 goals in a DAG.]`
 
-> Goals. But not the kind you check off in a standup. These are a **dependency graph** — bound to actual data in the graph.
+> Not standup checkoffs. A **dependency graph** bound to actual data.
 
-`[Point to the DAG structure — 4 roots on the left, flowing right through gate nodes to FDA Submission.]`
+`[Point to the DAG — 4 roots flowing right through gate nodes to FDA Submission.]`
 
-> Four roots: Requirements Locked, Risk Analysis Complete, Biocompatibility Cleared, Architecture Decided. They flow through **gate nodes** — AND gates, OR gates. You can't verify until requirements are locked AND risk analysis is done. But 510(k) readiness is an OR gate — verification OR clinical approval can unblock it.
+> Requirements Locked, Risk Analysis Complete, Biocompatibility Cleared, Architecture Decided — flowing through AND gates and OR gates. You can't verify until requirements are locked AND risk analysis is done. But 510(k) readiness is an OR gate.
 >
-> This is how regulated workflows actually work. Not a linear checklist — a **dependency web** where different paths converge.
+> This is how regulated workflows actually work. A **dependency web**, not a checklist.
 
 `[Click "Risk Analysis Complete" — GoalDetailDrawer opens.]`
 
-> Click a goal — it shows what needs to happen. Variables to collect: risk tolerance, highest-risk subsystem. Relevant nords to visit: the 8 risk items. The AI doesn't march through a script. It **navigates the graph organically** and collects what it needs along the way.
->
-> The user never feels railed. They're having a conversation. The system is solving a dependency graph.
+> Variables to collect: risk tolerance, highest-risk subsystem. Relevant nords to visit. The AI navigates the graph organically — collects what it needs along the way. The user never feels railed.
 
 ---
 
-## ACT 5 — COLLECTIONS ⏱ 2:20 – 2:40
+## ACT 5 — TESTS ⏱ 1:55 – 2:20
 
-`[Open the Collections panel from the header.]`
+`[Click the Tests tab in the dock. TestRunner opens with 5 pre-seeded scenarios.]`
 
-> Collections are the questions the AI is trained to ask — fifteen variables across five groups. Regulatory strategy, risk posture, clinical status, engineering readiness, business planning.
+> Before you ship a conversation, you test it. Five synthetic users — cooperative, tangential, reluctant, adversarial, rushed — each with a clear objective.
 
-`[Expand "Regulatory & Strategy" group.]`
+`[Click "Tangential User". Point to the behavior profile and objective.]`
 
-> "What's your regulatory pathway?" "Who's the predicate device?" These aren't form fields. They're **conversation goals** woven into natural dialogue. The AI asks them when they're contextually relevant — not in order, not on a schedule.
+> This user buries data in stories, drifts off-topic. The objective: "Determine the regulatory pathway." We set the agent model, the user model, max rounds, and a termination goal — stop when `regulatory_pathway` is collected.
 
-`[Point to a variable description.]`
+`[Click "Run Test" (or point to latest_run results).]`
 
-> Every variable has a rich description — enough context for the AI to ask an intelligent question. "The FDA regulatory pathway determines the submission strategy, predicate device requirements, and clinical evidence needed." The AI uses this to frame the question **like someone who actually understands the domain.**
-
-> And when a goal fires, its achieved prompt resolves `{{predicate_device}}` to whatever the user said. The AI congratulates the team with **their own words** baked in.
+> The system runs a full AI-vs-AI conversation. Scores the result. Did the AI stay in persona? Did it collect the variables? Synthetic NPS. You ship when all five pass green.
 
 ---
 
-## ACT 6 — SHARE & CHAT ⏱ 2:40 – 3:10
+## ACT 6 — SHARE & CHAT ⏱ 2:20 – 2:50
 
 `[Open the Share panel. Click "Create Share Link".]`
 
-> Ship it. One click — share link generated.
+> One click — share link generated.
 
-`[Copy the link. Open in a second browser tab (incognito). The ShareChat page loads.]`
+`[Copy and open in incognito. ShareChat loads with a welcome message.]`
 
-> This is what your stakeholder sees. Clean chat interface. No canvas, no admin UI. Just a conversation with an AI that knows the entire graph.
+> This is what your stakeholder sees. Clean chat. No canvas, no admin UI. The welcome message appears as a natural chat bubble — the AI's opening move, not placeholder text.
 
 `[Type: "I'm the VP of Regulatory. Walk me through our 510(k) readiness."]`
 
-> Watch. The AI adopts the regulatory persona. It navigates the graph — references specific test results, risk mitigations, requirement traceability. It asks about the predicate device, submission quarter — but **only when it's natural to ask.**
+> The AI adopts the regulatory persona. References specific test results, risk mitigations, requirement traceability. Asks about the predicate device, submission quarter — but **only when natural.**
 >
-> The user isn't filling out a form. They're having a conversation with someone who understands FDA 510(k) submissions. The goals fire in the background. The variables get collected. The workflow completes.
-
-`[Let the AI respond. Point to the variable being collected.]`
-
-> That's the difference. A generic chatbot would ask these fifteen questions in a list. Nords embeds them in a conversation that **feels like expertise.**
+> The goals fire in the background. The variables get collected. The workflow completes. A generic chatbot would ask fifteen questions in a list. Nords embeds them in a conversation that **feels like expertise.**
 
 ---
 
 ## CLOSING
 
-> That's Nords. Take any domain — medical devices, legal compliance, financial audits, clinical trials, security assessments — model the knowledge as a graph, define the personas who live in it, set the goals that matter, and ship an AI conversation that feels like **talking to a domain expert.**
+> That's Nords. Any domain — medical devices, legal compliance, financial audits, clinical trials — model the knowledge as a graph, define the personas who live in it, set the goals that matter, test it against five different user personalities, and ship an AI conversation that feels like **talking to a domain expert.**
 >
 > Not a chatbot. Not a form. A **knowledge experience.**
 >
-> The graph is the product.
+> **The graph is the product. The conversation is the interface. The domain is the moat.**
 
 ---
 
 ## EMERGENCY FALLBACK BEATS
 
-If something breaks mid-demo, pivot to these standalone moments:
-
 | Beat | Action | Line |
-|------|--------|------|
+|---|---|---|
 | **Data drag** | Drag any card. Distance changes. | "Distance is data." |
 | **Board flip** | Switch dimension dropdown | "Every relationship is already a board." |
 | **Persona swap** | Click any persona | "Same project, different map — no dashboards." |
 | **Goal DAG** | Show the goal canvas | "A dependency web, not a checklist." |
+| **Test Runner** | Open Tests tab, show 5 scenarios | "Ship when all five pass green." |
 | **Share link** | Open any share URL | "Domain expertise in one link." |
