@@ -18,9 +18,9 @@
 
 `[Click into Pulse Sense CGM. Full canvas renders. ~64 cards visible.]`
 
-> Nords lets you build AI conversations that actually understand your business — the stuff that's too specialized for ChatGPT and too messy for a form.
+> Nords digitizes **extreme knowledge** — the deep, specialized expertise that lives in people's heads, in dense process documents, in tribal know-how — and makes it accessible to any AI.
 
-> You're looking at a real project. A team building a medical device — a glucose monitor. Every card is something they care about — a requirement, a risk, a test they need to run. Every line connecting them means something too.
+> You're looking at a real project. A team building a medical device — a glucose monitor. Every card is something they care about — a requirement, a risk, a test they need to run. Every line connecting them means something too. This isn't a wiki or a spreadsheet. It's a **living knowledge graph** — and any AI can plug into it.
 
 `[Zoom to "Battery thermal runaway" Risk card. Click — property sheet opens.]`
 
@@ -49,6 +49,8 @@
 `[Switch to "Assigned To".]`
 
 > One more click — now it's by person. Marcus has **seven things on his plate**. You get a new board for every relationship type in your project. Zero setup.
+
+> And here's the thing — all of this knowledge, every card, every relationship, every business process baked into this board — it's all exposed through **MCP**. Any AI that speaks the protocol can read this graph, navigate it, ask questions against it. You're not locked into one model or one vendor. You digitize the knowledge once, and it's accessible to **any AI, forever.**
 
 ---
 
@@ -124,7 +126,7 @@
 
 ## CLOSING
 
-> That's Nords. Pick any domain — medical devices, legal, finance, clinical trials — put the knowledge in a graph, give the AI personas and goals, test it against five different personalities, and ship.
+> That's Nords. Take the extreme knowledge trapped in your organization — the processes, the expertise, the stuff only three people understand — digitize it into a graph, give the AI personas and goals, test it, and ship. Any AI that speaks MCP can access it. You build it once.
 
 > Your users get a conversation that feels like **talking to the smartest person in the room.**
 
