@@ -54,27 +54,39 @@
 
 ---
 
-## ACT 3 — PERSONAS ⏱ 1:00 – 1:30
+## ACT 3 — EXPERT LENSES ⏱ 1:00 – 1:40
 
-`[Click the Persona lens in the dock. Dr. Priya Sharma loads. Heatmap activates.]`
+`[Click the Persona lens in the dock. Dr. Priya Sharma loads. Graph reshapes around regulatory concerns.]`
 
-> Five people work on this device. A regulatory expert, an engineer, a clinical researcher, a quality lead, a product director. They all care about different things.
+> This is your consultancy in a box. Five experts work on this device — regulatory, engineering, clinical, quality, product. Each one sees the same sixty-four cards, but they care about completely different things.
 
-> This is Priya — she handles regulatory. Watch what happened. The risks and compliance items pulled to the center. The engineering stuff faded. She didn't set a filter. The graph **reorganized around what matters to her.**
+> This is Priya — regulatory strategist. Watch what happened. Risks, submission blockers, traceability gaps snapped to the center. Engineering decisions faded to the edges. The graph **reshaped around her expertise.**
 
-`[Click Marcus Cole. Graph reshapes.]`
+`[Click the persona avatar in the center of the graph. PersonaLensDrawer opens — weight sliders visible.]`
 
-> Now Marcus — the engineer. Completely different map. Systems, interfaces, technical decisions front and center.
+> And here's how you tune the bias. Every category has a weight — how much this expert cares about it. Watch the graph as I drag this.
 
-`[Quick-click Sarah Kim.]`
+`[Drag the "Mitigates" slider from +60 to +100. Graph animates in real time — mitigation relationships pull tighter.]`
 
-> Sarah — clinical research. Protocols, patient studies, approval status. Same sixty-four cards, three totally different views. **Nobody built a dashboard.** Each persona defines what's important, and the graph responds.
+> See that? Risk mitigations just pulled closer together. The graph is **physically responding** to how much this expert values that relationship.
 
-> And when the AI talks to someone, it picks up that persona's perspective — what to focus on, what to avoid, how to sound. It's not a chatbot reading a script. It feels like talking to someone who **actually knows this stuff.**
+`[Drag "Informs" slider down to -30. Graph animates — informational connections push outward.]`
+
+> Drop informational connections — they fade and spread. Priya doesn't care about those. She cares about what mitigates what and what blocks what.
+
+`[Close the drawer. Open the persona flyout in the dock. Click Marcus Cole. Graph completely reshapes.]`
+
+> Now Marcus — the systems engineer. Completely different map. Interfaces, subsystems, architecture decisions front and center. Same cards, totally different expertise.
+
+`[Click Sarah Kim. Graph reshapes again.]`
+
+> Sarah — clinical research. Protocols, patient enrollment, IRB status. Three experts, three completely different maps. **Nobody built a dashboard.** You're looking at what each person actually knows, modeled as weighted relationships.
+
+> And when the AI talks through one of these lenses, it doesn't just see differently — it **thinks** differently. Guardrails, mental models, a voice. It's not a chatbot. It's a **domain expert.**
 
 ---
 
-## ACT 4 — THE GOAL DAG ⏱ 1:30 – 1:55
+## ACT 4 — THE GOAL DAG ⏱ 1:40 – 2:05
 
 `[Click the Goals lens. GoalCanvas renders — 12 goals in a DAG.]`
 
@@ -90,7 +102,7 @@
 
 ---
 
-## ACT 5 — TESTS ⏱ 1:55 – 2:20
+## ACT 5 — TESTS ⏱ 2:05 – 2:30
 
 `[Click the Tests tab in the dock. TestRunner opens with 5 pre-seeded scenarios.]`
 
@@ -106,7 +118,7 @@
 
 ---
 
-## ACT 6 — SHARE & CHAT ⏱ 2:20 – 2:50
+## ACT 6 — SHARE & CHAT ⏱ 2:30 – 3:00
 
 `[Open the Share panel. Click "Create Share Link".]`
 
@@ -142,7 +154,8 @@
 |---|---|---|
 | **Data drag** | Drag any card. Distance changes. | "Moving cards changes the data." |
 | **Board flip** | Switch dimension dropdown | "New board for every relationship. Zero setup." |
-| **Persona swap** | Click any persona | "Same project, different map — no dashboards." |
+| **Expert lens** | Click persona, open drawer, drag weight slider | "Consultancy in a box — the graph reshapes around their expertise." |
+| **Bias slider** | Drag any weight slider in PersonaLensDrawer | "The graph physically responds to how much this expert values that relationship." |
 | **Goal DAG** | Show the goal canvas | "Real work isn't a checklist. It's a dependency web." |
 | **Test Runner** | Open Tests tab, show 5 scenarios | "Ship when all five go green." |
 | **Share link** | Open any share URL | "Expertise in one link." |
