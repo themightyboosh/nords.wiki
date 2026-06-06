@@ -18,17 +18,17 @@
 
 `[Click into Pulse Sense CGM. Full canvas renders. ~64 cards visible.]`
 
-> Nords is a platform for building AI experiences around **deep domain knowledge** — too specialized for a generic chatbot, too complex for a form.
->
-> This is a medical device team heading toward FDA 510(k) clearance. Every card is a typed object — requirements, risks, test cases, architecture decisions. Every line is a typed relationship with its own properties.
+> Nords lets you build AI conversations that actually understand your business — the stuff that's too specialized for ChatGPT and too messy for a form.
+
+> You're looking at a real project. A team building a medical device — a glucose monitor. Every card is something they care about — a requirement, a risk, a test they need to run. Every line connecting them means something too.
 
 `[Zoom to "Battery thermal runaway" Risk card. Click — property sheet opens.]`
 
-> Severity 4, probability 1. Mitigates through the Wireless Transmitter subsystem. Elimination strategy. This is **ISO 14971 risk analysis** modeled as a graph.
+> Here's a risk — "battery thermal runaway." You can see how serious it is, what part of the device it affects, how the team plans to deal with it. All structured, all queryable — and the AI can see every bit of it.
 
 `[Drag the Risk card closer to the Subsystem it mitigates.]`
 
-> Distance went from 0.6 to 0.3. Stage label updated. **Distance is data.** The AI reads these exact values.
+> Now watch — I just dragged this card closer. The relationship changed. The label updated. **Moving things on the canvas actually changes the data.** The AI reads position, distance, proximity — it all means something.
 
 ---
 
@@ -36,19 +36,19 @@
 
 `[Click the Board icon in the dock.]`
 
-> Same project. Board view.
+> Same project, different view.
 
 `[Default dimension: "Design Control Phase" — FDA waterfall columns visible.]`
 
-> User Need → Design Input → Design Output → Verification → Validation → Transfer. This **emerged from the data**. The graph already knows.
+> These columns are the stages this device has to go through before it can ship. Nobody configured this board — it **came from the data**. The relationships already encode where everything belongs.
 
 `[Switch dimension to "Blocks".]`
 
-> NC-001 is blocking the 14-day wear test. NC-005 is blocking applicator force consistency. Critical path, one click.
+> One click — now we see what's blocking what. Two items stuck. That's your critical path.
 
 `[Switch to "Assigned To".]`
 
-> Marcus Cole has **seven items**. Every relationship type is already a board dimension. No configuration. The domain model **is** the product.
+> One more click — now it's by person. Marcus has **seven things on his plate**. You get a new board for every relationship type in your project. Zero setup.
 
 ---
 
@@ -56,19 +56,19 @@
 
 `[Click the Persona lens in the dock. Dr. Priya Sharma loads. Heatmap activates.]`
 
-> Five people work on this device. Regulatory strategist, systems engineer, clinical researcher, quality manager, product director. Each sees — and talks about — completely different things.
->
-> Risks, submission blockers, traceability gaps snap to center. Architecture fades. The graph **reshaped around her expertise.**
+> Five people work on this device. A regulatory expert, an engineer, a clinical researcher, a quality lead, a product director. They all care about different things.
+
+> This is Priya — she handles regulatory. Watch what happened. The risks and compliance items pulled to the center. The engineering stuff faded. She didn't set a filter. The graph **reorganized around what matters to her.**
 
 `[Click Marcus Cole. Graph reshapes.]`
 
-> Subsystems, interfaces, failure surfaces. Same sixty-four cards, completely different map.
+> Now Marcus — the engineer. Completely different map. Systems, interfaces, technical decisions front and center.
 
 `[Quick-click Sarah Kim.]`
 
-> Protocols, enrollment targets, IRB status. Three maps, **no dashboards.** The personas define what matters — weighted by connection type, weighted by goal — and the graph responds.
->
-> When AI adopts a persona, it doesn't just see differently. It **thinks** differently — guardrails, mental models, a voice. The conversation feels like talking to a **domain expert**, not a chatbot.
+> Sarah — clinical research. Protocols, patient studies, approval status. Same sixty-four cards, three totally different views. **Nobody built a dashboard.** Each persona defines what's important, and the graph responds.
+
+> And when the AI talks to someone, it picks up that persona's perspective — what to focus on, what to avoid, how to sound. It's not a chatbot reading a script. It feels like talking to someone who **actually knows this stuff.**
 
 ---
 
@@ -76,17 +76,15 @@
 
 `[Click the Goals lens. GoalCanvas renders — 12 goals in a DAG.]`
 
-> Not standup checkoffs. A **dependency graph** bound to actual data.
+> These are the things the team needs to accomplish — but they're not a flat checklist. They're connected. Some things have to happen before other things can start.
 
 `[Point to the DAG — 4 roots flowing right through gate nodes to FDA Submission.]`
 
-> Requirements Locked, Risk Analysis Complete, Biocompatibility Cleared, Architecture Decided — flowing through AND gates and OR gates. You can't verify until requirements are locked AND risk analysis is done. But 510(k) readiness is an OR gate.
->
-> This is how regulated workflows actually work. A **dependency web**, not a checklist.
+> See the flow? Lock down requirements, finish risk analysis, clear biocompatibility, decide the architecture — then and only then can you start verification. Some gates need **everything** done. Some just need **one path** to clear. That's how real work actually flows.
 
 `[Click "Risk Analysis Complete" — GoalDetailDrawer opens.]`
 
-> Variables to collect: risk tolerance, highest-risk subsystem. Relevant nords to visit. The AI navigates the graph organically — collects what it needs along the way. The user never feels railed.
+> Click a goal and you see what the AI needs to get done — questions to ask, data to collect, cards to visit. But the user doesn't see any of this. They just have a conversation. The AI figures out when to ask what.
 
 ---
 
@@ -94,15 +92,15 @@
 
 `[Click the Tests tab in the dock. TestRunner opens with 5 pre-seeded scenarios.]`
 
-> Before you ship a conversation, you test it. Five synthetic users — cooperative, tangential, reluctant, adversarial, rushed — each with a clear objective.
+> Before you ship, you test. Five fake users — one who cooperates, one who rambles, one who gives one-word answers, one who argues, one who's in a rush.
 
 `[Click "Tangential User". Point to the behavior profile and objective.]`
 
-> This user buries data in stories, drifts off-topic. The objective: "Determine the regulatory pathway." We set the agent model, the user model, max rounds, and a termination goal — stop when `regulatory_pathway` is collected.
+> This one wanders off-topic and buries answers in stories. The test: can the AI still figure out the regulatory strategy? We pick the models, set a round limit, and tell it when to stop.
 
 `[Click "Run Test" (or point to latest_run results).]`
 
-> The system runs a full AI-vs-AI conversation. Scores the result. Did the AI stay in persona? Did it collect the variables? Synthetic NPS. You ship when all five pass green.
+> Hit run — two AIs have a full conversation. One plays the user, one plays the agent. Did the agent stay on track? Did it get the answers it needed? You ship when all five go green.
 
 ---
 
@@ -110,26 +108,26 @@
 
 `[Open the Share panel. Click "Create Share Link".]`
 
-> One click — share link generated.
+> One click — you get a link.
 
 `[Copy and open in incognito. ShareChat loads with a welcome message.]`
 
-> This is what your stakeholder sees. Clean chat. No canvas, no admin UI. The welcome message appears as a natural chat bubble — the AI's opening move, not placeholder text.
+> This is what your end user sees. Clean chat. No graph, no admin panel. Just a conversation with an AI that knows everything about the project. It even opens with a welcome message — like a real person greeting you.
 
 `[Type: "I'm the VP of Regulatory. Walk me through our 510(k) readiness."]`
 
-> The AI adopts the regulatory persona. References specific test results, risk mitigations, requirement traceability. Asks about the predicate device, submission quarter — but **only when natural.**
->
-> The goals fire in the background. The variables get collected. The workflow completes. A generic chatbot would ask fifteen questions in a list. Nords embeds them in a conversation that **feels like expertise.**
+> Watch. The AI picks up the right persona. It talks about specific test results, specific risks — not generic advice. It asks smart follow-up questions, but **only when they fit naturally.** 
+
+> Nobody's filling out a form. The AI is collecting everything it needs through a conversation that **feels like talking to an expert.** That's the difference.
 
 ---
 
 ## CLOSING
 
-> That's Nords. Any domain — medical devices, legal compliance, financial audits, clinical trials — model the knowledge as a graph, define the personas who live in it, set the goals that matter, test it against five different user personalities, and ship an AI conversation that feels like **talking to a domain expert.**
->
-> Not a chatbot. Not a form. A **knowledge experience.**
->
+> That's Nords. Pick any domain — medical devices, legal, finance, clinical trials — put the knowledge in a graph, give the AI personas and goals, test it against five different personalities, and ship.
+
+> Your users get a conversation that feels like **talking to the smartest person in the room.**
+
 > **The graph is the product. The conversation is the interface. The domain is the moat.**
 
 ---
@@ -138,9 +136,9 @@
 
 | Beat | Action | Line |
 |---|---|---|
-| **Data drag** | Drag any card. Distance changes. | "Distance is data." |
-| **Board flip** | Switch dimension dropdown | "Every relationship is already a board." |
+| **Data drag** | Drag any card. Distance changes. | "Moving cards changes the data." |
+| **Board flip** | Switch dimension dropdown | "New board for every relationship. Zero setup." |
 | **Persona swap** | Click any persona | "Same project, different map — no dashboards." |
-| **Goal DAG** | Show the goal canvas | "A dependency web, not a checklist." |
-| **Test Runner** | Open Tests tab, show 5 scenarios | "Ship when all five pass green." |
-| **Share link** | Open any share URL | "Domain expertise in one link." |
+| **Goal DAG** | Show the goal canvas | "Real work isn't a checklist. It's a dependency web." |
+| **Test Runner** | Open Tests tab, show 5 scenarios | "Ship when all five go green." |
+| **Share link** | Open any share URL | "Expertise in one link." |
