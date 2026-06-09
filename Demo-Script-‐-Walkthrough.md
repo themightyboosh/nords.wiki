@@ -18,13 +18,13 @@
 
 `[Click into Pulse Sense CGM. Full canvas renders. ~64 cards visible.]`
 
-> Nords digitizes **extreme knowledge** — the deep, specialized expertise that lives in people's heads, in dense process documents, in tribal know-how — and makes it accessible to any AI.
+> Again, Nords is about digitizing and using expertise and making it accessible to any AI.
 
-> You're looking at a real project. A team building a medical device — a glucose monitor. Every card is something they care about — a requirement, a risk, a test they need to run. Every line connecting them means something too. This isn't a wiki or a spreadsheet. It's a **living knowledge graph** — and any AI can plug into it.
+> So here's a project. A team building a medical device — a glucose monitor. Every card is something they care about — a requirement, a risk, a test they need to run. Every line connecting them means something too. This isn't a wiki or a spreadsheet. It's a **living knowledge graph** — that any AI can plug into it.
 
 `[Zoom to "Battery thermal runaway" Risk card. Click — property sheet opens.]`
 
-> Here's a risk — "battery thermal runaway." You can see how serious it is, what part of the device it affects, how the team plans to deal with it. All structured, all queryable — and the AI can see every bit of it.
+> Here's a risk — "battery thermal runaway." You can see how serious it is, what part of the device it affects, how the team plans to deal with it. All structured, all queryable — all visible to the AI.
 
 `[Drag the Risk card closer to the Subsystem it mitigates.]`
 
@@ -36,11 +36,11 @@
 
 `[Click the Board icon in the dock.]`
 
-> Same project, different view.
+> So here's the Same project, with a different and familiar view.
 
 `[Default dimension: "Design Control Phase" — FDA waterfall columns visible.]`
 
-> These columns are the stages this device has to go through before it can ship. Nobody configured this board — it **came from the data**. The relationships already encode where everything belongs.
+> These columns are the stages this device has to go through before it can ship. Nobody initally configured this board — it **came from the data**.  
 
 `[Switch dimension to "Blocks".]`
 
@@ -50,7 +50,7 @@
 
 > One more click — now it's by person. Marcus has **seven things on his plate**. You get a new board for every relationship type in your project. Zero setup.
 
-> And here's the thing — all of this knowledge, every card, every relationship, every business process baked into this board — it's all exposed through **MCP**. Any AI that speaks the protocol can read this graph, navigate it, ask questions against it. You're not locked into one model or one vendor. You digitize the knowledge once, and it's accessible to **any AI, forever.**
+> And here's the thing — all of this knowledge, every card, every relationship, every business process baked into this board — it's all exposed through **MCP**. Desined so that any AI that speaks the protocol can read this graph, navigate it, ask questions against it. You're not locked into one model or one vendor. You digitize the knowledge once, and it's accessible to **any AI**
 
 ---
 
@@ -58,7 +58,7 @@
 
 `[Click the Persona lens in the dock. Dr. Priya Sharma loads. Graph reshapes around regulatory concerns.]`
 
-> This is your consultancy in a box. Five experts work on this device — regulatory, engineering, clinical, quality, product. Each one sees the same sixty-four cards, but they care about completely different things.
+> This is your consultancy in a box. Five experts work on this device — regulatory, engineering, clinical, quality, product. Each one sees the same data, but they care about completely different things.
 
 > This is Priya — regulatory strategist. Watch what happened. Risks, submission blockers, traceability gaps snapped to the center. Engineering decisions faded to the edges. The graph **reshaped around her expertise.**
 
