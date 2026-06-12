@@ -1,7 +1,7 @@
 # Demo Script — Walkthrough
 
 > **Project:** Pulse Sense CGM — Design Control
-> **Duration:** 3 min (live) · 5 min (recorded with pauses)
+> **Duration:** 5 min (live) · 7 min (recorded with pauses)
 > **Seed command:** `npx tsx --env-file=.env src/seed-demo.ts user@example.com`
 
 ---
@@ -10,7 +10,7 @@
 
 - Fresh seed. Browser at `/projects`. Full-screen, dark mode.
 - Have a second browser tab ready (incognito) for the Share link.
-- Verify the **Tests** tab shows 5 pre-seeded scenarios (happy path, tangential, reluctant, adversarial, rushed).
+- Verify the **Test → Tests** panel shows 5 pre-seeded scenarios (happy path, tangential, reluctant, adversarial, rushed).
 
 ---
 
@@ -80,7 +80,7 @@
 
 `[Click Sarah Kim. Graph reshapes again.]`
 
-> Sarah — clinical research. Protocols, patient enrollment, IRB status. Three experts, three completely different maps. **Nobody built a dashboard.** You're looking at what each person actually knows, modeled as weighted relationships.
+> Sarah — clinical research. Protocols, patient enrollment, IRB status. We're looking at three of the five experts on this project — three completely different maps. **Nobody built a dashboard.** You're looking at what each person actually knows, modeled as weighted relationships.
 
 > And when the AI talks through one of these lenses, it doesn't just see differently — it **thinks** differently. Guardrails, mental models, a voice. It's not a chatbot. It's a **domain expert.**
 
@@ -104,7 +104,7 @@
 
 ## ACT 5 — TESTS ⏱ 2:05 – 2:30
 
-`[Click the Tests tab in the dock. TestRunner opens with 5 pre-seeded scenarios.]`
+`[Click Test in the header bar → Tests. TestRunner opens with 5 pre-seeded scenarios.]`
 
 > Before you ship, you test. Five fake users — one who cooperates, one who rambles, one who gives one-word answers, one who argues, one who's in a rush.
 
@@ -120,7 +120,7 @@
 
 ## ACT 6 — SHARE & CHAT ⏱ 2:30 – 3:00
 
-`[Open the Share panel. Click "Create Share Link".]`
+`[Click Publish in the header bar → Share. Click "Create Share Link".]`
 
 > One click — you get a link.
 
@@ -138,9 +138,85 @@
 
 ---
 
+## ACT 7 — CREATE A PERSONA ⏱ 3:00 – 3:30
+
+`[Click Direct in the header bar → Personas. ManagePersonas modal opens.]`
+
+> Every expert on this project started right here. Let's create a new one live.
+
+`[Click "+ New Persona". New persona appears in the sidebar. Type name: "Dr. Maya Rodriguez".]`
+
+> We name her, pick an avatar, set a color — but that's just the surface. Watch.
+
+`[Click the avatar to open the picker. Browse a few seeds, drag the hue slider. Fill Background: "Former FDA reviewer with 12 years in medical device regulatory affairs."]`
+
+> Background — who she is and what she's done. This isn't cosmetic. When the AI speaks through this persona, this context shapes every answer.
+
+`[Fill Primary Motivation: "Ensure patient safety through rigorous design verification." Fill Voice & Tone: "Precise and methodical. References FDA guidance documents."]`
+
+> Motivation drives what the AI pushes for. Voice & tone controls how it speaks. Same data, completely different delivery.
+
+`[Scroll down. Click "Add a mental model". Name: "Risk-Benefit Analysis Framework". Body: "Weighs clinical benefit against residual risk using ISO 14971 methodology."]`
+
+> Mental models are the secret weapon. They're thinking frameworks the AI applies before answering — not just what it says, but **how it reasons.**
+
+`[Drag category relevance sliders — pull Mitigates up, push Informs down.]`
+
+> And finally — relevance. How much does this expert care about each type of relationship? Drag these sliders, and the entire persona lens reshapes around her priorities.
+
+> Each persona isn't just a name — it's a full behavioral profile. **When the AI speaks through this lens, it doesn't just see differently — it thinks differently.**
+
+---
+
+## ACT 8 — CREATE A TYPE ⏱ 3:30 – 3:55
+
+`[Click Design in the header bar → Types. ManageTypes modal opens showing existing types.]`
+
+> Types are the building blocks of your knowledge graph. Every card on the canvas is an instance of a type. Let's make a new one.
+
+`[Click "+ New Type". Rename to "Verification Activity". Click the icon button — browse icons, pick one. Drag the hue slider to set a color.]`
+
+> Name, icon, color — so it's instantly recognizable on the graph.
+
+`[Fill description: "Testing or inspection activity that confirms design outputs meet requirements."]`
+
+> The description tells the AI what this type represents. Not for humans to read — for the AI to understand.
+
+`[Click "+ Add Property". Name: "Protocol ID", type: short_text. Add "Status" (type: select). Add "Due Date" (type: date).]`
+
+> Properties are the schema. Every card of this type will carry these fields. Protocol ID, status, due date — structured data the AI can query, filter, and reason about.
+
+> **Define the schema once, and every card inherits it.** That's types.
+
+---
+
+## ACT 9 — CREATE A CATEGORY ⏱ 3:55 – 4:25
+
+`[Click Design in the header bar → Categories. ManageTypes modal opens on the Categories tab.]`
+
+> Categories define **how cards connect.** Every line on the graph is an instance of a category. Let's create one.
+
+`[Click "+ New Category". Rename to "Validates". Pick an icon and color.]`
+
+> This category represents a verification relationship — "this test **validates** that requirement."
+
+`[Fill description: "Formal verification that an output meets its specification." Type verb: "validates". Set direction labels — forward: "against", reverse: "by", both: "with".]`
+
+> Every category has a verb and direction labels. "Test A **validates against** Requirement B" — or reading it the other way, "Requirement B **is validated by** Test A." The verb and prepositions make the graph readable in both directions.
+
+`[Click "→ Forward" as the default direction. Toggle "═ Spectrum" mode.]`
+
+> Default direction — most validations flow forward. And we've turned on spectrum mode, which gives this category an intensity axis. That means connections of this type can carry a measurement — and the board view generates columns from it automatically.
+
+> **Categories are the relationships. Types are the nodes. Together, they define the entire knowledge graph.**
+
+---
+
 ## CLOSING
 
-> That's Nords. Take the extreme knowledge trapped in your organization — the processes, the expertise, the stuff only three people understand — digitize it into a graph, give the AI personas and goals, test it, and ship. Any AI that speaks MCP can access it. You build it once.
+> That's Nords. Take the extreme knowledge trapped in your organization — the processes, the expertise, the stuff only three people understand — digitize it into a graph. Define your types and categories. Give the AI personas with mental models and goals. Test it against adversarial users. Then ship — a single link.
+
+> Any AI that speaks MCP can access the graph. You build it once.
 
 > Your users get a conversation that feels like **talking to the smartest person in the room.**
 
@@ -157,5 +233,8 @@
 | **Expert lens** | Click persona, open drawer, drag weight slider | "Consultancy in a box — the graph reshapes around their expertise." |
 | **Bias slider** | Drag any weight slider in PersonaLensDrawer | "The graph physically responds to how much this expert values that relationship." |
 | **Goal DAG** | Show the goal canvas | "Real work isn't a checklist. It's a dependency web." |
-| **Test Runner** | Open Tests tab, show 5 scenarios | "Ship when all five go green." |
-| **Share link** | Open any share URL | "Expertise in one link." |
+| **Test Runner** | Click Test → Tests in header | "Ship when all five go green." |
+| **Share link** | Click Publish → Share in header | "Expertise in one link." |
+| **Create persona** | Click Direct → Personas in header | "Each persona is a full behavioral profile — not just a name." |
+| **Create type** | Click Design → Types in header | "Define the schema once, every card inherits it." |
+| **Create category** | Click Design → Categories in header | "Categories define how cards connect." |
