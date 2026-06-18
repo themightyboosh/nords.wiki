@@ -1,23 +1,41 @@
-# Nords — Talk Track Script
+AI is getting faster - and smarter every day.  
 
-Every company is trying to make AI smarter about their business. They try RAG — but RAG is flat. It finds documents, it can't connect them. They try graphs — but graph tools are built for engineers, not product teams.
+Yet, no matter how powerful AI becomes, it can still just **know** about your business without really **knowing** your business — and not leverage the hard-won institutional knowledge that actually drives outcomes.
 
-So teams are stuck briefing AI manually. Copy, paste, and explain again. That's not collaborating with AI — that's data entry.
+That gap isn't closed with better models. It closes with better context.
 
-Nords fixes this. We give companies a way to capture their expertise quickly and empower AI actually deliver it. It's a knowledge graph that feels like a whiteboard. Cards, lines and a canvas. But underneath — everything is structured, typed, and AI-navigable. Even visual distance is data. Most tools stop at context — here's your data. A graph gets you to meaning — here's how it connects. Nords gets you to expertise — here's what matters and why. Your CRO and your engineer see the same project through completely different lenses. Automatically.
-Let me show you.
+And retrieval alone won't get you there. You can throw documents at AI, but documents don't capture how your knowledge connects. The real meaning lives in the relationships — between your processes, your decisions, and your data. Retrieval finds answers. Your business needs reasoning.
 
+Which is why we built Nords.
 
+Nords is a visual, no-code workspace where your teams structure their expertise into living knowledge graphs. It's essentially a whiteboard that thinks in graphs.
 
-AI is getting smarter faster  - and the pressure is on for companies to close the gap between value and hype. But in order for AI to truly do this it can't be a generalist or summarizer - it needs to possess the proprietary expertise and knowledge that creates value and follow  defined processes to succesful outcomes.
+AI is getting faster - and smarter every day.  
 
-This is what Nords does. Even in closed environments, It gives companies a way to capture expertise and process to either create agents or make their AI experiences smarter by connecting via MCP to any LLM your company is using (logo brag - show all 5) - it it does so easily.
+Yet, no matter how powerful AI becomes, it can still just **know** about your business without really **knowing** your business — and not leverage the hard-won institutional knowledge that actually drives outcomes.
 
-The intent was to create a tool that feels more like a whiteboard with cards, lines and a canvas and goals where <inserts the benefits of a knowlegde graph whithuo sa¥ing it) - with †he ability to xcreate expert lenseses who view and react to the information. Nords is designed to get to AI to expertise.  
+That gap isn't closed with better models. It closes with better context.
 
-by combining knowledge graph that feels like a whiteboard. Cards, lines and a canvas. But underneath — everything is structured, typed, and AI-navigable. Even visual distance is data. Most tools stop at context — here's your data. A graph gets you to meaning — here's how it connects. Nords gets you to expertise — here's what matters and why. Your CRO and your engineer see the same project through completely different lenses. Automatically.
-Let me show you.
- 
+And retrieval alone won't get you there. You can throw documents at AI, but documents don't capture how your knowledge connects. The real meaning lives in the relationships — between your processes, your decisions, and your data. Retrieval finds answers. Your business needs reasoning.
 
+Which is why we built Nords.
 
-Anthropic: Claude 3.5 Sonnet, Claude 3 Opus, and Claude 3 Haiku (the pioneers of the MCP standard).OpenAI: GPT-4o, GPT-4, and GPT-3.5 Turbo.Google: Gemini 1.5 Pro and Gemini 2.0.Mistral: Large, Medium, and Codestral.DeepSeek: DeepSeek-V3 and DeepSeek-Coder.
+Nords is a visual, no-code workspace where your teams structure their expertise into living knowledge graphs. It's essentially a whiteboard that thinks in graphs.
+
+AI is getting faster - and smarter every day.  
+
+Yet, no matter how powerful AI becomes, it can still just **know** about your business without really **knowing** your business — and not leverage the hard-won institutional knowledge that actually drives outcomes.
+
+That gap isn't closed with better models. It closes with better context.
+
+And retrieval alone won't get you there. You can throw documents at AI, but documents don't capture how your knowledge connects. The real meaning lives in the relationships — between your processes, your decisions, and your data. Retrieval finds answers. Your business needs reasoning.
+
+Which is why we built Nords.
+
+Nords is a visual, no-code workspace where your teams structure their expertise into living knowledge graphs. It's essentially a whiteboard that thinks in graphs.
+
+As a native MCP server, Nords snaps into any major LLM, giving it what training data never will: your proprietary intelligence. Expert Lenses turn domain expertise into AI behavior — shaping what the model sees and how it reasons for every use case.
+
+But Nords doesn't just inform AI; it gives AI follow-through. Living Goals track progress, guide conversations, and unlock dependencies over time — turning passive knowledge into momentum.
+
+Nords gets AI to expertise. Let me show you...   
